@@ -1,0 +1,1 @@
+SECTIONS=("executive_summary","macro_analysis","industry_analysis","company_analysis","financial_analysis","valuation_analysis","historical_market_risk","recent_events","management_guidance","future_outlook","bull_case","bear_case","key_risks","missing_data")

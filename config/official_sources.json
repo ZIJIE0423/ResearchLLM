@@ -1,0 +1,10 @@
+{
+  "NVDA":[
+    {"url":"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/","title":"NVIDIA third quarter fiscal 2027 results","published_at":"2026-11-17","period_end":"2026-10-25"},
+    {"url":"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/","title":"NVIDIA board reinstates Jensen Huang as CEO","published_at":"2026-11-23"}
+  ],
+  "MSFT":[
+    {"url":"https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast","title":"Microsoft first quarter fiscal 2027 results","published_at":"2026-10-28","period_end":"2026-09-30"},
+    {"url":"https://news.microsoft.com/source/2026/10/28/microsoft-earnings-press-release-available-on-investor-relations-website-31","title":"Microsoft first quarter results release notice","published_at":"2026-10-28"}
+  ]
+}

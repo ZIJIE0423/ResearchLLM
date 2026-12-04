@@ -1,0 +1,5 @@
+{
+"AAPL":["Apple","AAPL","US","USD"],"NVDA":["NVIDIA","NVDA","US","USD"],"MSFT":["Microsoft","MSFT","US","USD"],"PLTR":["Palantir","PLTR","US","USD"],"CSCO":["Cisco","CSCO","US","USD"],
+"688256.SH":["Cambricon","688256.SS","CN","CNY"],"601138.SH":["Foxconn Industrial Internet","601138.SS","CN","CNY"],"002230.SZ":["iFLYTEK","002230.SZ","CN","CNY"],"002415.SZ":["Hikvision","002415.SZ","CN","CNY"],
+"9984.T":["SoftBank","9984.T","JP","JPY"],"7203.T":["Toyota","7203.T","JP","JPY"],"005930.KS":["Samsung Electronics","005930.KS","KR","KRW"],"000660.KS":["SK Hynix","000660.KS","KR","KRW"],"2330.TW":["TSMC","2330.TW","TW","TWD"],"2317.TW":["Hon Hai","2317.TW","TW","TWD"]
+}

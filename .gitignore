@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+outputs/
+demo_results/
+final_runs/
+integration_results/
+data/filings/
+data/live_cache/
+# Course archives and generated evidence may contain third-party full text.
+# Keep them local; restore them separately for real research runs.
+data/snapshot/
+v4_runs/
+workspace_data/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.log
