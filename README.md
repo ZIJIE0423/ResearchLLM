@@ -109,7 +109,7 @@ npm --prefix frontend run build
 npm --prefix frontend audit
 ```
 
-2026-12-04 本地结果：**37 项后端测试通过，1 项 Windows 符号链接权限测试跳过；前端构建通过；npm audit 0 vulnerabilities。** 另有真实 NVDA 在线研究、Copilot 和页面渲染记录，见 [实测记录](docs/VALIDATION.md)。
+2026-12-04 本地结果：**后端共 37 项测试，36 项通过，1 项 Windows 符号链接权限测试跳过；前端构建通过；npm audit 0 vulnerabilities。** 另有真实 NVDA 在线研究、Copilot 和页面渲染记录，见 [实测记录](docs/VALIDATION.md)。
 
 ## API 文档
 

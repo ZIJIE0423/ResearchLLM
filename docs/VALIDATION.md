@@ -5,8 +5,8 @@
 ## 自动测试
 
 - 后端：`python -m unittest discover -s tests -v`
-  - 37 项测试完成，**全部通过**。
-  - 其中 1 项符号链接测试因 Windows 权限而显式 skip；不是伪造通过。
+  - 共 37 项测试：**36 项通过，1 项显式 skip**。
+  - 跳过项为 Windows 符号链接权限测试；不是伪造通过。
   - 覆盖财务/风险计算、引用与截止日期、快照完整性、研究窗口、模块、缓存策略、事件、上传目录、官方来源失败、工作流、Copilot、模板、调度、数据源、报告比较、密钥脱敏和 synthetic 导入隔离。
 - 前端：`npm run build`，TypeScript 与 Vite 生产构建通过。
 - 依赖：`npm audit --audit-level=high`，**0 vulnerabilities**。
