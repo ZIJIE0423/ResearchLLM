@@ -15,6 +15,7 @@ from fastapi import FastAPI, File, Form, HTTPException, Query, Request, UploadFi
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import ValidationError
 
 from .copilot import CopilotEngine
@@ -132,8 +133,9 @@ def create_app(*, data_dir: str | Path | None = None, v4_runs_dir: str | Path | 
     app.state.filings_dir = filings
     app.state.client_factory = build_client
     app.state.upload_lock = threading.Lock()
+    cors_origins = LOCAL_ORIGINS + [origin.strip().rstrip("/") for origin in os.getenv("WORKSPACE_CORS_ORIGINS", "").split(",") if origin.strip()]
     app.add_middleware(
-        CORSMiddleware, allow_origins=LOCAL_ORIGINS, allow_credentials=False,
+        CORSMiddleware, allow_origins=list(dict.fromkeys(cors_origins)), allow_credentials=False,
         allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"], allow_headers=["Content-Type"],
     )
     app.add_exception_handler(RequestValidationError, _validation_error)
@@ -586,6 +588,28 @@ def create_app(*, data_dir: str | Path | None = None, v4_runs_dir: str | Path | 
                 os.replace(temporary, index)
         return {"ticker": ticker, "published_at": stored_record["published_at"], "period_end": stored_record["period_end"],
                 "sha256": digest, "document_type": stored_record["document_type"], "stored": True, "deduplicated": duplicate}
+
+    # Production uses one public port: FastAPI serves both /api and the built React SPA.
+    # API routes are registered above, so this fallback never shadows a valid endpoint.
+    frontend_dist = (PROJECT_ROOT / "frontend" / "dist").resolve()
+    if frontend_dist.is_dir():
+        assets_dir = frontend_dist / "assets"
+        if assets_dir.is_dir():
+            app.mount("/assets", StaticFiles(directory=assets_dir), name="frontend-assets")
+
+        @app.get("/{full_path:path}", include_in_schema=False)
+        def frontend_spa(full_path: str):
+            if full_path == "api" or full_path.startswith("api/"):
+                return JSONResponse(status_code=404, content={"detail": "API endpoint not found"})
+            if full_path:
+                candidate = (frontend_dist / full_path).resolve()
+                try:
+                    candidate.relative_to(frontend_dist)
+                except ValueError:
+                    return JSONResponse(status_code=404, content={"detail": "Not found"})
+                if candidate.is_file():
+                    return FileResponse(candidate)
+            return FileResponse(frontend_dist / "index.html")
 
     return app
 

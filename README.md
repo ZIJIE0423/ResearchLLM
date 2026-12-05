@@ -89,6 +89,31 @@ npm --prefix frontend run preview
 
 `frontend/dist/` 为静态构建结果；通过其他静态服务器托管时需自行配置 `/api` 反向代理和 SSE。
 
+FastAPI 也可直接托管已构建前端，实现单端口生产运行：
+
+```bash
+npm --prefix frontend run build
+python -m uvicorn workspace.app:app --host 0.0.0.0 --port "${PORT:-8000}"
+```
+
+### GitHub Pages 静态前端
+
+`.github/workflows/pages.yml` 会在 `main` 分支的前端或工作流变更后，构建并发布到：
+
+**https://zijie0423.github.io/ResearchLLM/**
+
+首次使用时，在仓库 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**。工作流已设置 `VITE_BASE_PATH=/ResearchLLM/`，并生成 `404.html` 支持前端路由刷新。
+
+GitHub Pages **只托管静态前端，不运行 FastAPI、SQLite、后台 worker 或 DeepSeek**。因此默认线上页面会明确显示静态预览，实时研究、Copilot、上传、调度和历史数据库需要独立后端。
+
+后端部署后，可在仓库 **Settings → Secrets and variables → Actions → Variables** 新增 `VITE_API_BASE_URL`（例如 `https://research-api.example.com`，不带 `/api`），再重新运行 Pages 工作流。后端需允许 Pages 来源跨域：
+
+```dotenv
+WORKSPACE_CORS_ORIGINS=https://zijie0423.github.io
+```
+
+不要把 DeepSeek Key 写入 Actions Variables、前端环境变量或仓库；Key 只能留在独立后端服务端。
+
 ## 数据准备与公开仓库边界
 
 **公开 GitHub 仓库不包含课程数据包、第三方全文、上传文件、真实 Key 或生成的研究报告。** 这些数据只保留在本地。克隆公开仓库后，需按数据许可自行恢复：

@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { researchApi } from '../api';
 import { normalizeRunEvent } from '../api/adapters';
+import { apiUrl } from '../api/client';
 import { useAsync } from '../api/hooks';
 import { Button, Card, EmptyState, ErrorState, LoadingState, Notice, PageHeader, StatusBadge, Tabs } from '../components/ui';
 import type { ResearchRun, RunEvent } from '../types';
@@ -92,7 +93,7 @@ export default function AgentMonitor() {
       return;
     }
     setStreamState('connecting');
-    const source = new EventSource(`/api/runs/${encodeURIComponent(selectedId)}/events/stream`);
+    const source = new EventSource(apiUrl(`/api/runs/${encodeURIComponent(selectedId)}/events/stream`));
     source.onopen = () => setStreamState('live');
     source.onmessage = (message) => {
       try {

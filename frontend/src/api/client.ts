@@ -1,3 +1,9 @@
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+
+export function apiUrl(path: string): string {
+  return `${API_BASE_URL}${path}`;
+}
+
 export class ApiError extends Error {
   status: number;
   details?: unknown;
@@ -18,10 +24,10 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 
   let response: Response;
   try {
-    response = await fetch(path, { ...init, headers });
+    response = await fetch(apiUrl(path), { ...init, headers });
   } catch (error) {
     throw new ApiError(
-      `无法连接研究服务。请确认后端已启动于 127.0.0.1:8000。${error instanceof Error ? ` ${error.message}` : ''}`,
+      `无法连接研究服务。请检查网络或稍后重试；本地开发时请确认后端已启动。${error instanceof Error ? ` ${error.message}` : ''}`,
       0,
     );
   }
@@ -64,5 +70,5 @@ export const api = {
 };
 
 export function artifactUrl(runId: string, artifact: string): string {
-  return `/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifact)}`;
+  return apiUrl(`/api/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(artifact)}`);
 }

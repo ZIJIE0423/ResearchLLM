@@ -672,6 +672,10 @@ select { appearance: auto; }
 .research-claim p { margin: 0; color: #26354a; font-size: 14px; line-height: 1.75; }
 .research-claim .citation-chips { margin-top: 10px; }
 
+.static-preview-notice { display: flex; align-items: center; gap: 12px; padding: 11px 28px; border-bottom: 1px solid #ead7a8; background: #fff8e8; color: #73520d; font-size: 12px; }
+.static-preview-notice strong { flex: 0 0 auto; font-size: 12px; }
+.static-preview-notice span { color: #80672f; }
+
 @media (max-width: 760px) {
   .page-content { padding: 22px 15px 35px; }
   .topbar { height: 55px; padding: 0 14px; }

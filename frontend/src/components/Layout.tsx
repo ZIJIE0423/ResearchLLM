@@ -61,6 +61,9 @@ export default function Layout() {
           <div className="topbar-left"><IconButton label="打开导航" className="mobile-menu" onClick={() => setMobileOpen(true)}><Menu size={20} /></IconButton><span className="topbar-section">Research Workspace</span><ChevronRight size={13} /><strong>{title}</strong></div>
           <div className="topbar-right"><span className="env-badge">RESEARCH</span><span className="topbar-divider" /><span className="api-label"><span className={`connection-dot ${error ? 'offline' : ''}`} />API {error ? 'Offline' : 'Online'}</span></div>
         </header>
+        {import.meta.env.VITE_STATIC_PREVIEW === 'true' && <div className="static-preview-notice" role="status">
+          <strong>GitHub Pages 静态预览</strong><span>前端已公开托管；实时研究、数据库与 Copilot 需要另行配置后端 API。</span>
+        </div>}
         <main className="page-content"><Outlet /></main>
         <footer className="app-footer">Equity Research Agent · 所有结论需结合原始披露独立核验 <span>数据截至各报告 as-of date</span></footer>
       </div>
