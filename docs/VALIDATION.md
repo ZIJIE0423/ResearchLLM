@@ -64,9 +64,19 @@
 - 未见加载失败、明显重叠或错位。
 - 截图仅保存在被 Git 忽略的 `workspace_data/`，不进入公开仓库。
 
+## GitHub Pages 静态发布（2026-12-05）
+
+- 公网地址：https://zijie0423.github.io/ResearchLLM/
+- `.github/workflows/pages.yml` 的正式 workflow dispatch 运行成功；后续 `main` 前端变更会自动构建发布。
+- 公网 HTML、JS、CSS 均实测返回 200，资源路径正确使用 `/ResearchLLM/`。
+- `404.html` 已生成，前端深链接返回 SPA 页面内容；GitHub Pages 对该回退使用 404 状态是其静态托管行为。
+- 无头 Chrome 已验证公网导航、静态预览提示和后端未连接提示；不会把 GitHub 404 HTML 原样展示给用户。
+- 静态构建未检出 DeepSeek Key；前端依赖审计仍为 0 vulnerabilities。
+- GitHub Pages 仅托管静态前端。FastAPI、SQLite、worker、真实研究和 Copilot 后端尚未公网部署。
+
 ## 尚需人工或外部环境验证
 
 - 未对每一份报告的全部语义、数字与外部原件做独立人工审计。
 - 外部网站、SEC、Yahoo、官方 IR 的未来可用性不能由一次测试保证。
 - FRED、中文/双语、其他公司、公网多用户权限仍未实现。
-- 未执行生产公网部署；交付为本地全栈应用与可复现启动命令。
+- 静态 Pages 默认不连接后端；需独立部署 FastAPI 后配置 `VITE_API_BASE_URL` 与 `WORKSPACE_CORS_ORIGINS`。
