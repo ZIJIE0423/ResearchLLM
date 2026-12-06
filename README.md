@@ -104,15 +104,30 @@ python -m uvicorn workspace.app:app --host 0.0.0.0 --port "${PORT:-8000}"
 
 首次使用时，在仓库 **Settings → Pages → Build and deployment** 中将 Source 设为 **GitHub Actions**。工作流已设置 `VITE_BASE_PATH=/ResearchLLM/`，并生成 `404.html` 支持前端路由刷新。
 
-GitHub Pages **只托管静态前端，不运行 FastAPI、SQLite、后台 worker 或 DeepSeek**。因此默认线上页面会明确显示静态预览，实时研究、Copilot、上传、调度和历史数据库需要独立后端。
+GitHub Pages **只托管静态前端，不运行 FastAPI、SQLite、后台 worker 或 DeepSeek**。因此线上站点以**真实历史运行快照**的方式展示产品形态：3 份真实报告、七阶段事件流、证据链、Copilot 历史问答与确定性计算结果均可浏览；发起新研究、保存模板、上传文件和修改 LLM 设置在静态站点中被明确禁用，不会伪造成功响应。
 
-后端部署后，可在仓库 **Settings → Secrets and variables → Actions → Variables** 新增 `VITE_API_BASE_URL`（例如 `https://research-api.example.com`，不带 `/api`），再重新运行 Pages 工作流。后端需允许 Pages 来源跨域：
+演示数据由 `frontend/scripts/export_demo.py` 从本地真实运行导出到 `frontend/public/demo/`（约 830 KB），已裁剪披露原文、移除本地路径、不含任何密钥。重新生成：
+
+```powershell
+$env:PYTHONPATH = (Get-Location).Path
+.venv\Scripts\python.exe frontend\scripts\export_demo.py
+```
+
+后端部署后，可在仓库 **Settings → Secrets and variables → Actions → Variables** 新增 `VITE_API_BASE_URL`（例如 `https://research-api.example.com`，不带 `/api`），再重新运行 Pages 工作流。前端检测到该变量后会自动停用快照层、全部改走真实 API。后端需允许 Pages 来源跨域：
 
 ```dotenv
 WORKSPACE_CORS_ORIGINS=https://zijie0423.github.io
 ```
 
 不要把 DeepSeek Key 写入 Actions Variables、前端环境变量或仓库；Key 只能留在独立后端服务端。
+
+本地预览静态构建（复现 Pages 的 `/ResearchLLM/` 基路径与路由回退）：
+
+```powershell
+npm --prefix frontend run build
+python frontend\scripts\preview_server.py 8091
+# 浏览 http://127.0.0.1:8091/ResearchLLM/
+```
 
 ## 数据准备与公开仓库边界
 

@@ -1,0 +1,4 @@
+# Generated demo artifacts must not be altered by line-ending conversion.
+# The PDF is binary; the Markdown and JSON are verbatim research output.
+frontend/public/demo/** -text
+*.pdf binary

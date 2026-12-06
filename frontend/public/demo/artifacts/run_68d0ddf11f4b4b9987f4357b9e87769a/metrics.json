@@ -1,0 +1,85 @@
+{
+  "risk.total_return": {
+    "value": -0.15823845012409632,
+    "unit": "ratio",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "risk.annual_volatility": {
+    "value": 0.5237905331570737,
+    "unit": "ratio",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "risk.max_drawdown": {
+    "value": 0.47529678709610323,
+    "unit": "ratio",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "risk.var95": {
+    "value": 0.04340068587357826,
+    "unit": "ratio",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "risk.cvar95": {
+    "value": 0.059993801896081216,
+    "unit": "ratio",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "risk.sharpe": {
+    "value": null,
+    "unit": "ratio",
+    "notes": "Unavailable or incompatible input",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "missing"
+  },
+  "risk.close": {
+    "value": 150.57000732421875,
+    "unit": "USD/share",
+    "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+    "input_source_ids": [
+      "S017"
+    ],
+    "status": "available"
+  },
+  "valuation.current_fy_consensus_multiple": {
+    "value": 16.12751277542932,
+    "unit": "multiple",
+    "input_source_ids": [
+      "S017",
+      "S051"
+    ],
+    "status": "available",
+    "notes": "Close 2026-12-03 divided by vendor normalized EPS consensus (0y) from 2026-11-18; not current consensus, not GAAP trailing P/E."
+  },
+  "valuation.next_fy_consensus_multiple": {
+    "value": 9.490792999884572,
+    "unit": "multiple",
+    "input_source_ids": [
+      "S017",
+      "S051"
+    ],
+    "status": "available",
+    "notes": "Close 2026-12-03 divided by vendor normalized EPS consensus (+1y) from 2026-11-18; not current consensus, not GAAP trailing P/E."
+  }
+}

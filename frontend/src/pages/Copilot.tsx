@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowRight, Bot, Calculator, ExternalLink, FileText, Link2, Plus, Send, Sparkles, User } from 'lucide-react';
 import { researchApi } from '../api';
+import { STATIC_DEMO } from '../api/client';
+import { DEMO_RUN_ID } from '../api/demo';
 import { useAsync } from '../api/hooks';
 import { Button, Card, DataContent, EmptyState, ErrorState, Field, LoadingState, Modal, Notice, PageHeader } from '../components/ui';
 import type { CopilotMessage } from '../types';
@@ -55,6 +57,10 @@ export default function Copilot() {
   }, [runId, selectedId, completedRuns, navigate]);
   useEffect(() => {
     if (!selectedId) { setSessionId(''); return; }
+    if (STATIC_DEMO) {
+      setSessionId(selectedId === DEMO_RUN_ID ? 'live_validation' : 'demo-empty-session');
+      return;
+    }
     const key = `equity-copilot-session:${selectedId}`;
     const saved = window.localStorage.getItem(key);
     const id = saved || newSessionId();
@@ -69,6 +75,7 @@ export default function Copilot() {
   };
 
   const send = async (value = input) => {
+    if (STATIC_DEMO) return;
     const message = value.trim();
     if (!message || !selectedId || !sessionId || sending) return;
     setSending(true);
@@ -114,23 +121,24 @@ export default function Copilot() {
   };
 
   return <div className="copilot-page">
-    <PageHeader eyebrow="GROUNDED ASSISTANT" title="Research Copilot" description="围绕已绑定报告提问，回答保留证据引用；可补充计算说明并创建可追溯的新版本。" actions={<><Button variant="secondary" onClick={resetSession} disabled={!selectedId}>新会话</Button><Button icon={<Plus size={15} />} disabled={!selectedId} onClick={() => setShowVersion(true)}>生成新版本</Button></>} />
+    <PageHeader eyebrow="GROUNDED ASSISTANT" title="Research Copilot" description="围绕已绑定报告提问，回答保留证据引用；可补充计算说明并创建可追溯的新版本。" actions={<><Button variant="secondary" onClick={resetSession} disabled={STATIC_DEMO || !selectedId}>新会话</Button><Button icon={<Plus size={15} />} disabled={STATIC_DEMO || !selectedId} title={STATIC_DEMO ? '静态快照不会创建新研究版本' : undefined} onClick={() => setShowVersion(true)}>生成新版本</Button></>} />
+    {STATIC_DEMO && <Notice title="真实 Copilot 历史问答快照"><p>主样例保留了模型真实调用 calculate_growth 与 lookup_metric 的回答、计算输入和来源引用。输入框在静态站点中只读，接入后端后可继续追问。</p></Notice>}
     <Card className="copilot-binding"><div><FileText size={18} /><span>绑定研究报告</span></div><select value={selectedId} onChange={(event) => bindRun(event.target.value)} disabled={runsState.loading || !completedRuns.length}><option value="">选择已完成的报告…</option>{completedRuns.map((run) => <option key={run.id} value={run.id}>{run.ticker} · {run.as_of ?? run.id} · v{run.version ?? 1}</option>)}</select>{selectedRun && <Link to={`/reports/${selectedRun.id}`}>查看原报告 <ArrowRight size={14} /></Link>}</Card>
     {runsState.error && <ErrorState error={runsState.error} onRetry={() => void runsState.reload()} />}
     {!runsState.loading && !completedRuns.length && !runsState.error && <EmptyState title="暂无可绑定的已完成报告" description="先完成一次研究运行，再使用 Copilot 进行有引用的追问。" action={<Link className="button button-primary button-sm" to="/research/new">New Research</Link>} />}
     {selectedId && <div className="copilot-layout">
       <Card className="chat-panel">
-        <div className="chat-header"><div><span className="copilot-icon"><Sparkles size={18} /></span><div><strong>{reportState.data?.title ?? `${selectedRun?.ticker ?? 'Research'} Copilot`}</strong><small>Session {sessionId.slice(0, 8)} · 会话由服务端持久化</small></div></div><span className="grounded-badge"><Link2 size={12} />Grounded in report</span></div>
+        <div className="chat-header"><div><span className="copilot-icon"><Sparkles size={18} /></span><div><strong>{reportState.data?.title ?? `${selectedRun?.ticker ?? 'Research'} Copilot`}</strong><small>Session {sessionId.slice(0, 8)} · {STATIC_DEMO ? '真实历史问答快照' : '会话由服务端持久化'}</small></div></div><span className="grounded-badge"><Link2 size={12} />Grounded in report</span></div>
         <div className="chat-messages">
           {sessionState.loading && !sessionState.data ? <LoadingState label="正在恢复持久会话…" /> : <>
             {sessionState.error && !sessionState.data?.messages.length && <Notice tone="warning" title="未能恢复已有会话">{sessionState.error.message}。你仍可发送第一条消息以创建会话。</Notice>}
-            {!sessionState.data?.messages.length && <div className="chat-welcome"><span><Bot size={25} /></span><h2>一起审阅这份研究</h2><p>回答应基于报告与证据。若数据不足，请要求 Copilot 明确说明，而不是推测。</p><div className="suggested-prompts">{prompts.map((prompt) => <button key={prompt} onClick={() => void send(prompt)} disabled={sending}>{prompt}<ArrowRight size={14} /></button>)}</div></div>}
+            {!sessionState.data?.messages.length && <div className="chat-welcome"><span><Bot size={25} /></span><h2>一起审阅这份研究</h2><p>回答应基于报告与证据。若数据不足，请要求 Copilot 明确说明，而不是推测。</p><div className="suggested-prompts">{prompts.map((prompt) => <button key={prompt} onClick={() => void send(prompt)} disabled={STATIC_DEMO || sending}>{prompt}<ArrowRight size={14} /></button>)}</div></div>}
             {sessionState.data?.messages.map((message, index) => <MessageBubble key={`${message.id}-${index}`} message={message} />)}
             {sending && <div className="assistant-thinking"><Bot size={16} /><span>Copilot 正在检索报告与证据…</span><i /><i /><i /></div>}
           </>}
           <div ref={chatEndRef} />
         </div>
-        <div className="chat-composer">{sendError && <Notice tone="error">{sendError}</Notice>}<textarea value={input} onChange={(event) => setInput(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); void send(); } }} placeholder="询问报告结论、计算口径或证据… (Enter 发送，Shift+Enter 换行)" rows={3} disabled={sending || !sessionId} /><div><span>回答不构成投资建议 · 请核查原始引用</span><Button icon={<Send size={15} />} loading={sending} disabled={!input.trim() || !sessionId} onClick={() => void send()}>发送</Button></div></div>
+        <div className="chat-composer">{sendError && <Notice tone="error">{sendError}</Notice>}<textarea value={input} onChange={(event) => setInput(event.target.value)} onKeyDown={(event) => { if (event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); void send(); } }} placeholder={STATIC_DEMO ? '静态演示仅展示已导出的真实问答；连接后端后可继续提问。' : '询问报告结论、计算口径或证据… (Enter 发送，Shift+Enter 换行)'} rows={3} disabled={STATIC_DEMO || sending || !sessionId} /><div><span>回答不构成投资建议 · 请核查原始引用</span><Button icon={<Send size={15} />} loading={sending} disabled={STATIC_DEMO || !input.trim() || !sessionId} onClick={() => void send()}>发送</Button></div></div>
       </Card>
       <aside className="copilot-context"><Card><h3>Report Context</h3>{reportState.loading ? <LoadingState compact /> : reportState.error ? <Notice tone="warning">报告上下文加载失败：{reportState.error.message}</Notice> : reportState.data && <><dl className="summary-list"><div><dt>公司</dt><dd>{reportState.data.ticker}</dd></div><div><dt>As-of date</dt><dd>{reportState.data.as_of ?? '—'}</dd></div><div><dt>Version</dt><dd>{reportState.data.version ?? '—'}</dd></div><div><dt>Evidence</dt><dd>{reportState.data.evidence.length} 条</dd></div></dl><div className="context-summary"><strong>Executive Summary</strong><DataContent value={reportState.data.executive_summary} /></div></>}</Card><Card className="copilot-boundary"><Calculator size={18} /><h3>计算透明性</h3><p>可直接要求“补充计算说明”。Copilot 返回的公式、输入与限制会显示在对应回答中。</p></Card></aside>
     </div>}

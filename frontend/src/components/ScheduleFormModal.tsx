@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { researchApi } from '../api';
+import { STATIC_DEMO } from '../api/client';
 import type { Capabilities, ResearchConfig, Schedule, UnknownRecord } from '../types';
 import ResearchConfigForm from './ResearchConfigForm';
 import { Button, Field, Modal, Notice } from './ui';
@@ -48,6 +49,7 @@ export default function ScheduleFormModal({ config, schedule, onClose, onSaved, 
 
   return <Modal title={schedule ? '编辑定期研究' : '转为定期研究'} description="服务端将按频率与时区调度；每次运行沿用以下研究配置。" onClose={onClose}>
     <div className="modal-form">
+      {STATIC_DEMO && <Notice title="只读配置快照">可以检查调度与研究参数，但静态页面不会保存修改或创建真实任务。</Notice>}
       {error && <Notice tone="error">{error}</Notice>}
       <Field label="任务名称" required><input value={name} onChange={(event) => setName(event.target.value)} /></Field>
       <div className="form-grid form-grid-3">

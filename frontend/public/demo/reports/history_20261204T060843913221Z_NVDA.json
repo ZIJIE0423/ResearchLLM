@@ -1,0 +1,5556 @@
+{
+  "run_id": "history_20261204T060843913221Z_NVDA",
+  "ticker": "NVDA",
+  "as_of": "2026-12-03",
+  "version": 1,
+  "research": {
+    "executive_summary": [
+      {
+        "type": "fact",
+        "text": "Q3 FY27 (period ended 2026-10-25): revenue, operating income and EPS all rose sharply Y/Y with GAAP gross margin above 74%; GAAP and non-GAAP results are nearly identical, so quality gap is small this quarter.",
+        "source_ids": [
+          "S012",
+          "S019"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Demand visibility is contractually large (multi-hundred-billion supply/capacity commitments and a $130B±3% Q4 guide that excludes China DC compute), but commitments cut both ways: they lock in memory supply and also lock NVIDIA into payments if demand softens.",
+        "source_ids": [
+          "S019",
+          "S033"
+        ]
+      }
+    ],
+    "macro_analysis": [
+      {
+        "type": "missing",
+        "text": "No macro dataset (rates, GDP, power/capex cycle indices, semiconductor cycle series) was supplied; the macro leg of the causal chain is unverified here.",
+        "source_ids": [
+          "S017"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "Market expectations beyond vendor consensus (S030) and news headlines (S031) are not available as verified data; both are third-party and dated 2026-11-18, before the 2026-11-23 CEO announcement.",
+        "source_ids": [
+          "S030",
+          "S031",
+          "S020"
+        ]
+      }
+    ],
+    "industry_analysis": [
+      {
+        "type": "inference",
+        "text": "Management reports substantial supply and capacity commitments, which support a supply-constraint hypothesis but do not independently establish that future demand exceeds available capacity.",
+        "source_ids": [
+          "S033"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "No source in this dataset quantifies third-party (AMD/custom ASIC) share, so competition pressure can only be monitored, not measured, from supplied evidence.",
+        "source_ids": [
+          "S019"
+        ]
+      }
+    ],
+    "company_analysis": [
+      {
+        "type": "fact",
+        "text": "Data Center revenue reached $107.6B in Q3 FY27, up 21% Q/Q and 110% Y/Y, driven by the Vera Rubin NVL72 ramp; Edge Computing and broader platform lines are far smaller.",
+        "source_ids": [
+          "S019"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Management instability is real: the CFO became interim CEO at the Q3 call, then the board reinstated the founder as CEO days later while an independent-committee investigation continues — a governance overhang distinct from operating performance.",
+        "source_ids": [
+          "S029",
+          "S020"
+        ]
+      }
+    ],
+    "financial_analysis": [
+      {
+        "type": "inference",
+        "text": "Receivables and inventory increased markedly from fiscal year-end. Compare collection days and inventory turnover over matched periods before inferring slower collections or excess stock.",
+        "source_ids": [
+          "S012"
+        ]
+      }
+    ],
+    "valuation_analysis": [
+      {
+        "type": "fact",
+        "text": "Approximate trailing earnings multiple is 16.17x, using reported annual EPS plus comparable YTD EPS difference; not an exact trailing EPS calculation.",
+        "source_ids": [
+          "S017",
+          "S003",
+          "S012"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "P/B unavailable because actual shares outstanding at the latest financial statement date were not established.",
+        "source_ids": []
+      },
+      {
+        "type": "inference",
+        "text": "The dated analyst-consensus multiples are conditional on forecast earnings and should not be interpreted as current consensus or fair value.",
+        "source_ids": [
+          "S017",
+          "S036"
+        ]
+      }
+    ],
+    "historical_market_risk": [
+      {
+        "type": "fact",
+        "text": "On matched dates 2025-12-03 to 2026-12-03, total return was -15.82% versus SPY +9.25%; difference -25.07 pp.",
+        "source_ids": [
+          "S017",
+          "S018"
+        ]
+      },
+      {
+        "type": "fact",
+        "text": "Realized beta 2.42 and correlation 0.69 describe historical co-movement, not forecast risk or causal attribution.",
+        "source_ids": [
+          "S017",
+          "S018"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "Risk-free series was unavailable; Sharpe is not reported.",
+        "source_ids": []
+      }
+    ],
+    "recent_events": [
+      {
+        "type": "fact",
+        "text": "On 2026-11-17 NVIDIA reported Q3 FY27 results and guided Q4 to $130B ±3% with gross margin 71–72%, explicitly assuming no China Data Center compute revenue.",
+        "source_ids": [
+          "S019"
+        ]
+      },
+      {
+        "type": "fact",
+        "text": "On 2026-11-23 the board reinstated Jensen Huang as President/CEO and director after an independent-committee investigation into a foreign intelligence effort, and formed a National Security and Export Control Committee plus a Chief Compliance Officer search; Jensen Huang had resigned on 2026-11-12 and Colette Kress had served as Interim CEO.",
+        "source_ids": [
+          "S020",
+          "S029"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "The Q3 call (2026-11-17) still stated the board did not intend to reinstate Huang; the later announcement supersedes that statement, so the call transcript's governance narrative is stale and must not be quoted as current.",
+        "source_ids": [
+          "S029",
+          "S020"
+        ]
+      }
+    ],
+    "management_guidance": [
+      {
+        "type": "fact",
+        "text": "Q4 FY27 guide: revenue $130B ±3% including an additional week, GAAP and non-GAAP gross margin 71–72%, opex ~$11.0B GAAP / ~$10.7B non-GAAP, full-year tax rate 16–18%.",
+        "source_ids": [
+          "S019"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "The guided gross-margin step-down to 71–72% from the Q3 FY27 actual level implies an expected margin headwind in the fourth quarter; the release does not quantify the drivers, so it is the single most checkable near-term margin datapoint.",
+        "source_ids": [
+          "S019",
+          "S012"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Aggressive forward guidance (~75% FY28 revenue growth) appears in the transcript summary but not in the press-release figure set, so it should be treated as call-level commentary requiring the full transcript for exact wording.",
+        "source_ids": [
+          "S029"
+        ]
+      }
+    ],
+    "future_outlook": [
+      {
+        "type": "inference",
+        "text": "Monitoring indicators: quarterly receivables growth versus revenue growth, inventory versus next-quarter revenue guide, cash conversion (OCF/net income), gross margin versus the 71–72% Q4 guide, and total commitments versus revenue.",
+        "source_ids": [
+          "S012",
+          "S019",
+          "S033"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Falsification of the demand thesis would include revenue missing the low end of guidance while commitments keep rising, or China Data Center compute revenue resuming without offsetting demand.",
+        "source_ids": [
+          "S019",
+          "S033"
+        ]
+      }
+    ],
+    "bull_case": [
+      {
+        "type": "inference",
+        "text": "The latest quarter shows positive cash FCF and a high current ratio. Cash plus disclosed short-term marketable debt securities exceeds lease-excluded debt; lease obligations and securities liquidity still matter.",
+        "source_ids": [
+          "S012"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Demand-side bull case: a $130B quarterly guide excluding China, plus hyperscaler/neocloud named deployments (Azure, Google Cloud, OCI, CoreWeave, Nebius), supports multi-quarter revenue visibility.",
+        "source_ids": [
+          "S019"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Confirming indicators to monitor: gross margin holding at or above the guided 71–72%, receivables growth decelerating below revenue growth, and cash conversion stabilizing.",
+        "source_ids": [
+          "S019",
+          "S012"
+        ]
+      }
+    ],
+    "bear_case": [
+      {
+        "type": "inference",
+        "text": "Receivables and inventory increased markedly from fiscal year-end. Compare collection days and inventory turnover over matched periods before inferring slower collections or excess stock.",
+        "source_ids": [
+          "S012"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Commitment bear case: supply/capacity commitments of $279B and up-to-20-year data-center leases create downside payment obligations if AI demand or pricing weakens, and these sit largely outside the reported debt ratio.",
+        "source_ids": [
+          "S033",
+          "S012"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Falsifiers for the bear case: receivables growth normalizing to revenue growth, commitments stabilizing or falling relative to revenue, and margins holding at or above the guided 71–72% floor.",
+        "source_ids": [
+          "S012",
+          "S033",
+          "S019"
+        ]
+      }
+    ],
+    "key_risks": [
+      {
+        "type": "fact",
+        "text": "Export-control and national-security risk is explicit: the Q4 outlook excludes China DC compute, and the board created a dedicated National Security and Export Control Committee.",
+        "source_ids": [
+          "S019",
+          "S020"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Governance/key-person risk: the founder-CEO resignation, interim-CFO-as-CEO period, subsequent reinstatement, and an ongoing independent investigation plus government inquiries create event risk in either direction.",
+        "source_ids": [
+          "S029",
+          "S020"
+        ]
+      },
+      {
+        "type": "inference",
+        "text": "Estimate-staleness risk: consensus and price targets are dated 2026-11-18, before the 2026-11-23 reinstatement, so the forward multiple and the wide low–high estimate range may not reflect current expectations.",
+        "source_ids": [
+          "S030",
+          "S020"
+        ]
+      }
+    ],
+    "missing_data": [
+      {
+        "type": "missing",
+        "text": "No customer-concentration percentages: the 10-Q/10-K extracts returned XBRL tag metadata only, not the revenue/AR concentration values.",
+        "source_ids": [
+          "S021",
+          "S024"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "No DSO, receivables aging, inventory turns, purchase-commitment balance at 2026-10-25, or lease-adjusted leverage; the debt ratios provided explicitly exclude leases.",
+        "source_ids": [
+          "S012"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "No macro series, no risk-free rate (Sharpe unavailable), no peer multiples, and no verified competitor share data are present in the evidence.",
+        "source_ids": [
+          "S017"
+        ]
+      },
+      {
+        "type": "missing",
+        "text": "No source establishes any purchase relationship between NVIDIA and Microsoft; index membership is not evidence of issuer-to-issuer revenue.",
+        "source_ids": [
+          "S015",
+          "S016"
+        ]
+      }
+    ]
+  },
+  "evidence": {
+    "S001": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "NVDA annual financial facts 2024-01-28",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2024-01-28",
+      "published_at": "2026-02-25"
+    },
+    "S002": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "NVDA annual financial facts 2025-01-26",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2025-01-26",
+      "published_at": "2026-02-25"
+    },
+    "S003": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "NVDA annual financial facts 2026-01-25",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25"
+    },
+    "S004": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2024-04-28",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2024-04-28",
+      "published_at": "2025-05-28"
+    },
+    "S005": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2024-07-28",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2024-07-28",
+      "published_at": "2025-08-27"
+    },
+    "S006": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2024-10-27",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2024-10-27",
+      "published_at": "2025-11-19"
+    },
+    "S007": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2025-04-27",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2025-04-27",
+      "published_at": "2026-05-20"
+    },
+    "S008": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2025-07-27",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2025-07-27",
+      "published_at": "2026-08-26"
+    },
+    "S009": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2025-10-26",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2025-10-26",
+      "published_at": "2025-11-19"
+    },
+    "S010": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2026-04-26",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2026-04-26",
+      "published_at": "2026-05-20"
+    },
+    "S011": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_quarter_archive",
+      "synthetic": false,
+      "title": "NVDA archived quarterly facts 2026-07-26",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26"
+    },
+    "S012": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "v4_statement",
+      "synthetic": false,
+      "title": "NVIDIA third quarter fiscal 2027 results - extracted statement rows",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "period_end": "2026-10-25",
+      "published_at": "2026-11-17",
+      "source": "Official company investor relations"
+    },
+    "S013": {
+      "ticker": "MSFT",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "MSFT annual financial facts 2024-06-30",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "period_end": "2024-06-30",
+      "published_at": "2026-07-29"
+    },
+    "S014": {
+      "ticker": "MSFT",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "MSFT annual financial facts 2025-06-30",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "period_end": "2025-06-30",
+      "published_at": "2026-07-29"
+    },
+    "S015": {
+      "ticker": "MSFT",
+      "as_of": "2026-12-03",
+      "kind": "v4_annual",
+      "synthetic": false,
+      "title": "MSFT annual financial facts 2026-06-30",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
+      "period_end": "2026-06-30",
+      "published_at": "2026-07-29"
+    },
+    "S016": {
+      "ticker": "MSFT",
+      "as_of": "2026-12-03",
+      "kind": "v4_statement",
+      "synthetic": false,
+      "title": "0001193125-26-436133_msft-20260930.htm - extracted statement rows",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "period_end": "2026-09-30",
+      "published_at": "2026-10-28",
+      "source": "SEC EDGAR filing (official)"
+    },
+    "S017": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "prices",
+      "synthetic": false,
+      "url": "https://finance.yahoo.com/quote/NVDA/history"
+    },
+    "S018": {
+      "ticker": "SPY",
+      "as_of": "2026-12-03",
+      "kind": "v4_benchmark",
+      "synthetic": false,
+      "title": "SPY adjusted price benchmark",
+      "url": "https://finance.yahoo.com/quote/SPY/history"
+    },
+    "S019": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "official",
+      "synthetic": false,
+      "title": "NVIDIA third quarter fiscal 2027 results",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "period_end": "2026-10-25",
+      "published_at": "2026-11-17",
+      "source": "Official company investor relations",
+      "offset": 391,
+      "text": "year agoVera Rubin NVL72, the most versatile and advanced computing platform ever built, has shipped  SANTA CLARA, Calif., Nov.  17, 2026  (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up 103% from a year ago. For the quarter, GAAP and non-GAAP gross margins were 74.8% and 74.9%, respectively. GAAP and non-GAAP earnings per diluted share were $2.70 and $2.68, respectively.   “Our momentum is real. NVIDIA is an exceptional technology leader, powered by the relentless innovation of our people,” said Colette Kress, interim CEO and executive vice president and chief financial … [excerpt truncated for static demo]"
+    },
+    "S020": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "official",
+      "synthetic": false,
+      "title": "NVIDIA board reinstates Jensen Huang as CEO",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+      "published_at": "2026-11-23",
+      "source": "Official company investor relations",
+      "offset": 203,
+      "text": "CEO and Board Director\nNovember 23, 2026\nDownload this Press Release\nPDF Format (opens in new window)\nSANTA CLARA, Calif., Nov.  23, 2026  (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, th… [excerpt truncated for static demo]"
+    },
+    "S021": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000075_nvda-20260726.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 23400,
+      "text": "vda:OtherCountriesMember\n2025-01-27\n2025-07-27\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2026-04-27\n2026-07-26\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2026-01-26\n2026-07-26\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2025-04-28\n2025-07-27\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2025-01-27\n2025-07-27\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:RevenueCustomer1Member\nus-gaap:SalesRevenueNetMember\nnvda:ComputeAndNetworkingMember\n2026-04-27\n2026-07-2… [excerpt truncated for static demo]"
+    },
+    "S022": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000021_nvda-20260125.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 16200,
+      "text": "\n2024-01-29\n2025-01-26\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2023-01-30\n2024-01-28\n0001045810\nnvda:CustomerOneMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\nnvda:ComputeAndNetworkingSegmentMember\n2025-01-27\n2026-01-25\n0001045810\nnvda:CustomerTwoMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\nnvda:ComputeAndNetworkingSegmentMember\n2025-01-27\n2026-01-25\n0001045810\nnvda:CustomerOneMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\nnvda:ComputeAndNetworkingSegmentMember\n2024-01-29\n2025-01-26\n0001045810\nnvda:CustomerTwoMember\nus-gaap:CustomerConcentra… [excerpt truncated for static demo]"
+    },
+    "S023": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000075_nvda-20260726.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 12600,
+      "text": "Member\n2026-01-25\n0001045810\nus-gaap:EquitySecuritiesMember\n2026-07-26\n0001045810\nnvda:CarryingValuesAndFutureCommittedAmountsMember\n2026-07-26\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:AccountsReceivableCustomerAMember\nus-gaap:AccountsReceivableMember\n2026-01-26\n2026-07-26\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:AccountsReceivableCustomerBMember\nus-gaap:AccountsReceivableMember\n2026-01-26\n2026-07-26\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:AccountsReceivableCustomerCMember\nus-gaap:AccountsReceivableMember\n2026-01-26\n2026-07-26\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:AccountsReceivableCustomerDMember\nus-gaap:AccountsReceivableMembe… [excerpt truncated for static demo]"
+    },
+    "S024": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000021_nvda-20260125.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 9000,
+      "text": ":USTreasurySecuritiesMember\n2025-01-26\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\n2026-01-25\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\n2025-01-26\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\n2026-01-25\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\n2025-01-26\n0001045810\nnvda:CustomerOneMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:AccountsReceivableMember\n2025-01-27\n2026-01-25\n0001045810\nnvda:CustomerTwoMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:AccountsReceivableMember\n2025-01-27\n2026-01-25\n0001045810\nnvda:CustomerThreeMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:AccountsReceivableMember\n2025-01-27\n2026-01-25\n0001045810… [excerpt truncated for static demo]"
+    },
+    "S025": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000075_nvda-20260726.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 23400,
+      "text": "vda:OtherCountriesMember\n2025-01-27\n2025-07-27\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2026-04-27\n2026-07-26\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2026-01-26\n2026-07-26\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2025-04-28\n2025-07-27\n0001045810\nus-gaap:NonUsMember\nus-gaap:CustomerConcentrationRiskMember\nus-gaap:SalesRevenueNetMember\n2025-01-27\n2025-07-27\n0001045810\nus-gaap:CustomerConcentrationRiskMember\nnvda:RevenueCustomer1Member\nus-gaap:SalesRevenueNetMember\nnvda:ComputeAndNetworkingMember\n2026-04-27\n2026-07-2… [excerpt truncated for static demo]"
+    },
+    "S026": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000075_nvda-20260726.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 5400,
+      "text": "ritiesMember\nus-gaap:EquitySecuritiesFvNi\nus-gaap:FairValueInputsLevel2Member\n2026-07-26\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\nus-gaap:OtherAssetsNoncurrent\nus-gaap:FairValueInputsLevel2Member\n2026-07-26\n0001045810\nus-gaap:MoneyMarketFundsMember\nus-gaap:FairValueInputsLevel1Member\n2026-07-26\n0001045810\nus-gaap:MoneyMarketFundsMember\nus-gaap:CashAndCashEquivalentsAtCarryingValue\nus-gaap:FairValueInputsLevel1Member\n2026-07-26\n0001045810\nus-gaap:MoneyMarketFundsMember\nus-gaap:DebtSecuritiesCurrent\nus-gaap:FairValueInputsLevel1Member\n2026-07-26\n0001045810\nus-gaap:MoneyMarketFundsMember\nus-gaap:EquitySecuritiesFvNi\nus-gaap:FairValueInputsLevel1Member\n2026-07-26\n0001045810\nus… [excerpt truncated for static demo]"
+    },
+    "S027": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000075_nvda-20260726.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "period_end": "2026-07-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 9000,
+      "text": "1045810\nus-gaap:CorporateDebtSecuritiesMember\nus-gaap:EquitySecuritiesFvNi\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\nus-gaap:OtherAssetsNoncurrent\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\nus-gaap:CashAndCashEquivalentsAtCarryingValue\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMember\nus-gaap:DebtSecuritiesCurrent\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USGovernmentAgenciesDebtSecuritiesMe… [excerpt truncated for static demo]"
+    },
+    "S028": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000021_nvda-20260125.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 5400,
+      "text": "atentsAndLicensedTechnologyMember\n2025-01-26\n0001045810\nus-gaap:USTreasurySecuritiesMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USTreasurySecuritiesMember\nnvda:MarketableSecuritiesMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:USTreasurySecuritiesMember\nus-gaap:OtherNoncurrentAssetsMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\nnvda:MarketableSecuritiesMember\nus-gaap:FairValueInputsLevel2Member\n2026-01-25\n0001045810\nus-gaap:CorporateDebtSecuritiesMember\nus-gaap:OtherNoncurrentAssetsMember… [excerpt truncated for static demo]"
+    },
+    "S029": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "Q3 2027 earnings call transcript",
+      "url": "https://stockanalysis.com/stocks/nvda/transcripts/739383-q3-2027/",
+      "published_at": "2026-11-17",
+      "source": "StockAnalysis (transcripts provided by Quartr)",
+      "offset": 0,
+      "text": "NVIDIA (NVDA) Q3 2027 Earnings Call Transcript & Audio\nSource: StockAnalysis (transcripts provided by Quartr), retrieved 2026-11-18T23:16:30+08:00\nURL: https://stockanalysis.com/stocks/nvda/transcripts/739383-q3-2027/\nCompany: NVDA   Period: Q3 2027   Call date: 2026-11-17\n\nSummary:\nQ3 FY27 revenue hit a record $116B, with data center demand and the Vera Rubin ramp driving strong growth. FY28 revenue growth guidance rose to ~75%; supply constraints, export controls, and CEO succession remain key considerations.\n\n============================================================\nOperator\nGood afternoon. My name is Sarah, and I will be your conference operator today. At this time, I would like to we… [excerpt truncated for static demo]"
+    },
+    "S030": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "estimates",
+      "synthetic": false,
+      "title": "estimates",
+      "url": "https://finance.yahoo.com/quote/NVDA/analysis",
+      "published_at": "2026-11-18"
+    },
+    "S031": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "news",
+      "synthetic": false,
+      "title": "news",
+      "url": "https://finance.yahoo.com/quote/NVDA/news",
+      "published_at": "2026-11-18"
+    },
+    "S032": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "NVIDIA third quarter fiscal 2027 results",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "period_end": "2026-10-25",
+      "published_at": "2026-11-17",
+      "source": "Official company investor relations",
+      "offset": 0,
+      "text": "NVIDIA Corporation - NVIDIA Announces Financial Results for Third Quarter Fiscal 2027\nSkip to main content\nPress Release Details\nView all news\nNVIDIA Announces Financial Results for Third Quarter Fiscal 2027\nNovember 17, 2026\nDownload this Press Release\nPDF Format (opens in new window)\nRevenue of $115.8 billion, up 103% from a year agoData Center revenue of $107.6 billion, up 110% from a year agoVera Rubin NVL72, the most versatile and advanced computing platform ever built, has shipped  SANTA CLARA, Calif., Nov.  17, 2026  (GLOBE NEWSWIRE) -- NVIDIA (NASDAQ: NVDA) today reported revenue for the third quarter ended October 25, 2026, of $115.8 billion, up 20% from the previous quarter and up … [excerpt truncated for static demo]"
+    },
+    "S033": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000073_8k_q2fy27cfocommentary.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/q2fy27cfocommentary.htm",
+      "period_end": "2026-08-26",
+      "published_at": "2026-08-26",
+      "source": "SEC EDGAR 8-K exhibit (official)",
+      "offset": 0,
+      "text": "EX-99.2\n3\nq2fy27cfocommentary.htm\nEX-99.2\nDocument\nCFO Commentary on Second Quarter Fiscal 2027 Results\nQ2 Fiscal 2027 Summary\nGAAP\n($ in millions, except earnings per share)\nQ2 FY27\nQ1 FY27\nQ2 FY26\nQ/Q\nY/Y\nRevenue\n$96,221\n$81,615\n$46,743\n18\n%\n106\n%\nGross margin\n75.0\n%\n74.9\n%\n72.4\n%\n0.1 pts\n2.6 pts\nOperating expenses\n$8,408\n$7,621\n$5,413\n10\n%\n55\n%\nOperating income\n$63,734\n$53,536\n$28,440\n19\n%\n124\n%\nNet income\n$59,688\n$58,321\n$26,422\n2\n%\n126\n%\nDiluted earnings per share\n$2.46\n$2.39\n$1.08\n3\n%\n128\n%\nNon-GAAP\n($ in millions, except earnings per share)\nQ2 FY27\nQ1 FY27\nQ2 FY26\nQ/Q\nY/Y\nRevenue\n$96,221\n$81,615\n$46,743\n18\n%\n106\n%\nGross margin\n75.0\n%\n75.0\n%\n72.5\n%\n—\n2.5 pts\nOperating expenses\n$8,232\n$… [excerpt truncated for static demo]"
+    },
+    "S034": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "filing",
+      "synthetic": false,
+      "title": "0001045810-26-000021_nvda-20260125.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25",
+      "source": "SEC EDGAR filing (official)",
+      "offset": 0,
+      "text": "nvda-20260125\n0001045810\n2026\nFY\nfalse\n362\n460\nP1Y\nP2Y\nP1Y\nP3Y\nhttp://fasb.org/us-gaap/2025#AccruedLiabilitiesCurrent\niso4217:USD\nxbrli:shares\niso4217:USD\nxbrli:shares\nxbrli:pure\nnvda:period\nnvda:segment\n0001045810\n2025-01-27\n2026-01-25\n0001045810\n2025-07-25\n0001045810\n2026-02-20\n0001045810\n2025-10-27\n2026-01-25\n0001045810\nnvda:JohnO.DabiriMember\n2025-10-27\n2026-01-25\n0001045810\nnvda:JohnO.DabiriMember\n2026-01-25\n0001045810\nnvda:ColetteM.KressMember\n2025-10-27\n2026-01-25\n0001045810\nnvda:ColetteM.KressMember\n2026-01-25\n0001045810\n2024-01-29\n2025-01-26\n0001045810\n2023-01-30\n2024-01-28\n0001045810\n2026-01-25\n0001045810\n2025-01-26\n0001045810\nus-gaap:CommonStockMember\n2023-01-29\n0001045810\nus-gaap… [excerpt truncated for static demo]"
+    },
+    "S035": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "financials",
+      "synthetic": false,
+      "title": "Archived SEC XBRL annual financial snapshot",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "period_end": "2026-01-25",
+      "published_at": "2026-02-25"
+    },
+    "S036": {
+      "ticker": "NVDA",
+      "as_of": "2026-12-03",
+      "kind": "estimates",
+      "synthetic": false,
+      "title": "estimates",
+      "url": "https://finance.yahoo.com/quote/NVDA/analysis",
+      "published_at": "2026-11-18"
+    }
+  },
+  "depth": {
+    "metrics": {
+      "NVDA.annual.2024-01-28.revenue": {
+        "value": 60922000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.gross_profit": {
+        "value": 44301000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.gross_profit"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.operating_income": {
+        "value": 32972000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.operating_income"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.net_income": {
+        "value": 29760000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.net_income"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.ocf": {
+        "value": 28090000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.ocf"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.capex": {
+        "value": 1069000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.capex"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.eps": {
+        "value": 1.19,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.eps"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.assets": {
+        "value": 65728000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.assets"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.equity": {
+        "value": 42978000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.equity"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.gross_margin": {
+        "value": 0.7271757329043695,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.gross_profit",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.operating_margin": {
+        "value": 0.5412166376678376,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.operating_income",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.net_margin": {
+        "value": 0.4884934834706674,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.net_income",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.capex_intensity": {
+        "value": 0.017547027346442992,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.capex",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.cash_conversion": {
+        "value": 0.9438844086021505,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.ocf",
+          "NVDA.annual.2024-01-28.net_income"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2024-01-28.fcf": {
+        "value": 27021000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.ocf",
+          "NVDA.annual.2024-01-28.capex"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "NVDA.annual.2024-01-28.fcf_margin": {
+        "value": 0.4435343554052723,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "NVDA.annual.2024-01-28.ocf",
+          "NVDA.annual.2024-01-28.capex",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S001"
+        ],
+        "period": "2024-01-28",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.revenue": {
+        "value": 130497000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.gross_profit": {
+        "value": 97858000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.gross_profit"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.operating_income": {
+        "value": 81453000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.operating_income"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.net_income": {
+        "value": 72880000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.net_income"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.ocf": {
+        "value": 64089000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.ocf"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.capex": {
+        "value": 3236000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.capex"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.eps": {
+        "value": 2.94,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.eps"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.assets": {
+        "value": 111601000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.assets"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.equity": {
+        "value": 79327000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.equity"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.gross_margin": {
+        "value": 0.7498869705816992,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.gross_profit",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.operating_margin": {
+        "value": 0.6241752683969747,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.operating_income",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.net_margin": {
+        "value": 0.5584802715771244,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.net_income",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.capex_intensity": {
+        "value": 0.024797504923484832,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.capex",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.cash_conversion": {
+        "value": 0.8793770581778265,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.ocf",
+          "NVDA.annual.2025-01-26.net_income"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.fcf": {
+        "value": 60853000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.ocf",
+          "NVDA.annual.2025-01-26.capex"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "NVDA.annual.2025-01-26.fcf_margin": {
+        "value": 0.46631723334636044,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.ocf",
+          "NVDA.annual.2025-01-26.capex",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S002"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2025-01-26.revenue_growth": {
+        "value": 1.1420340763599355,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.revenue",
+          "NVDA.annual.2024-01-28.revenue"
+        ],
+        "input_source_ids": [
+          "S002",
+          "S001"
+        ],
+        "period": "2025-01-26",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.revenue": {
+        "value": 215938000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.gross_profit": {
+        "value": 153463000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.gross_profit"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.operating_income": {
+        "value": 130387000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.operating_income"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.net_income": {
+        "value": 120067000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.net_income"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.ocf": {
+        "value": 102718000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.capex": {
+        "value": 6042000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.capex"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.eps": {
+        "value": 4.9,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.eps"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.assets": {
+        "value": 206803000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.assets"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.equity": {
+        "value": 157293000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.equity"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.gross_margin": {
+        "value": 0.7106808435754708,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.gross_profit",
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.operating_margin": {
+        "value": 0.6038168363141272,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.operating_income",
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.net_margin": {
+        "value": 0.5560253406070261,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.net_income",
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.capex_intensity": {
+        "value": 0.027980253591308617,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.capex",
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.cash_conversion": {
+        "value": 0.855505675997568,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.annual.2026-01-25.net_income"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.fcf": {
+        "value": 96676000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.annual.2026-01-25.capex"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "NVDA.annual.2026-01-25.fcf_margin": {
+        "value": 0.44770258129648327,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.annual.2026-01-25.capex",
+          "NVDA.annual.2026-01-25.revenue"
+        ],
+        "input_source_ids": [
+          "S003"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.annual.2026-01-25.revenue_growth": {
+        "value": 0.6547353579009478,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.revenue",
+          "NVDA.annual.2025-01-26.revenue"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S002"
+        ],
+        "period": "2026-01-25",
+        "notes": ""
+      },
+      "NVDA.history.2024-04-28.revenue": {
+        "value": 26044000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-04-28.revenue"
+        ],
+        "input_source_ids": [
+          "S004"
+        ],
+        "period": "2024-04-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-04-28.net_income": {
+        "value": 14881000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-04-28.net_income"
+        ],
+        "input_source_ids": [
+          "S004"
+        ],
+        "period": "2024-04-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-04-28.ocf": {
+        "value": 15345000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-04-28.ocf"
+        ],
+        "input_source_ids": [
+          "S004"
+        ],
+        "period": "2024-04-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-04-28.net_margin": {
+        "value": 0.5713792044232837,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2024-04-28.net_income",
+          "NVDA.history.2024-04-28.revenue"
+        ],
+        "input_source_ids": [
+          "S004"
+        ],
+        "period": "2024-04-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-07-28.revenue": {
+        "value": 30040000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-07-28.revenue"
+        ],
+        "input_source_ids": [
+          "S005"
+        ],
+        "period": "2024-07-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-07-28.net_income": {
+        "value": 16599000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-07-28.net_income"
+        ],
+        "input_source_ids": [
+          "S005"
+        ],
+        "period": "2024-07-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-07-28.ocf": {
+        "value": 14488000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-07-28.ocf"
+        ],
+        "input_source_ids": [
+          "S005"
+        ],
+        "period": "2024-07-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-07-28.net_margin": {
+        "value": 0.5525632490013316,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2024-07-28.net_income",
+          "NVDA.history.2024-07-28.revenue"
+        ],
+        "input_source_ids": [
+          "S005"
+        ],
+        "period": "2024-07-28",
+        "notes": ""
+      },
+      "NVDA.history.2024-10-27.revenue": {
+        "value": 35082000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-10-27.revenue"
+        ],
+        "input_source_ids": [
+          "S006"
+        ],
+        "period": "2024-10-27",
+        "notes": ""
+      },
+      "NVDA.history.2024-10-27.net_income": {
+        "value": 19309000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-10-27.net_income"
+        ],
+        "input_source_ids": [
+          "S006"
+        ],
+        "period": "2024-10-27",
+        "notes": ""
+      },
+      "NVDA.history.2024-10-27.ocf": {
+        "value": 17627000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2024-10-27.ocf"
+        ],
+        "input_source_ids": [
+          "S006"
+        ],
+        "period": "2024-10-27",
+        "notes": ""
+      },
+      "NVDA.history.2024-10-27.net_margin": {
+        "value": 0.550396214582977,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2024-10-27.net_income",
+          "NVDA.history.2024-10-27.revenue"
+        ],
+        "input_source_ids": [
+          "S006"
+        ],
+        "period": "2024-10-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-04-27.revenue": {
+        "value": 44062000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-04-27.revenue"
+        ],
+        "input_source_ids": [
+          "S007"
+        ],
+        "period": "2025-04-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-04-27.net_income": {
+        "value": 18775000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-04-27.net_income"
+        ],
+        "input_source_ids": [
+          "S007"
+        ],
+        "period": "2025-04-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-04-27.ocf": {
+        "value": 27414000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-04-27.ocf"
+        ],
+        "input_source_ids": [
+          "S007"
+        ],
+        "period": "2025-04-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-04-27.net_margin": {
+        "value": 0.4261041260042667,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2025-04-27.net_income",
+          "NVDA.history.2025-04-27.revenue"
+        ],
+        "input_source_ids": [
+          "S007"
+        ],
+        "period": "2025-04-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-07-27.revenue": {
+        "value": 46743000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-07-27.revenue"
+        ],
+        "input_source_ids": [
+          "S008"
+        ],
+        "period": "2025-07-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-07-27.net_income": {
+        "value": 26422000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-07-27.net_income"
+        ],
+        "input_source_ids": [
+          "S008"
+        ],
+        "period": "2025-07-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-07-27.ocf": {
+        "value": 15365000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-07-27.ocf"
+        ],
+        "input_source_ids": [
+          "S008"
+        ],
+        "period": "2025-07-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-07-27.net_margin": {
+        "value": 0.5652611086151937,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2025-07-27.net_income",
+          "NVDA.history.2025-07-27.revenue"
+        ],
+        "input_source_ids": [
+          "S008"
+        ],
+        "period": "2025-07-27",
+        "notes": ""
+      },
+      "NVDA.history.2025-10-26.revenue": {
+        "value": 57006000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-10-26.revenue"
+        ],
+        "input_source_ids": [
+          "S009"
+        ],
+        "period": "2025-10-26",
+        "notes": ""
+      },
+      "NVDA.history.2025-10-26.net_income": {
+        "value": 31910000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-10-26.net_income"
+        ],
+        "input_source_ids": [
+          "S009"
+        ],
+        "period": "2025-10-26",
+        "notes": ""
+      },
+      "NVDA.history.2025-10-26.ocf": {
+        "value": 23751000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2025-10-26.ocf"
+        ],
+        "input_source_ids": [
+          "S009"
+        ],
+        "period": "2025-10-26",
+        "notes": ""
+      },
+      "NVDA.history.2025-10-26.net_margin": {
+        "value": 0.5597656387046978,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2025-10-26.net_income",
+          "NVDA.history.2025-10-26.revenue"
+        ],
+        "input_source_ids": [
+          "S009"
+        ],
+        "period": "2025-10-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-04-26.revenue": {
+        "value": 81615000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-04-26.revenue"
+        ],
+        "input_source_ids": [
+          "S010"
+        ],
+        "period": "2026-04-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-04-26.net_income": {
+        "value": 58321000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-04-26.net_income"
+        ],
+        "input_source_ids": [
+          "S010"
+        ],
+        "period": "2026-04-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-04-26.ocf": {
+        "value": 50344000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-04-26.ocf"
+        ],
+        "input_source_ids": [
+          "S010"
+        ],
+        "period": "2026-04-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-04-26.net_margin": {
+        "value": 0.7145867793910433,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2026-04-26.net_income",
+          "NVDA.history.2026-04-26.revenue"
+        ],
+        "input_source_ids": [
+          "S010"
+        ],
+        "period": "2026-04-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-07-26.revenue": {
+        "value": 96221000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-07-26.revenue"
+        ],
+        "input_source_ids": [
+          "S011"
+        ],
+        "period": "2026-07-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-07-26.net_income": {
+        "value": 59688000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-07-26.net_income"
+        ],
+        "input_source_ids": [
+          "S011"
+        ],
+        "period": "2026-07-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-07-26.ocf": {
+        "value": 24077000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.history.2026-07-26.ocf"
+        ],
+        "input_source_ids": [
+          "S011"
+        ],
+        "period": "2026-07-26",
+        "notes": ""
+      },
+      "NVDA.history.2026-07-26.net_margin": {
+        "value": 0.6203219671381507,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.history.2026-07-26.net_income",
+          "NVDA.history.2026-07-26.revenue"
+        ],
+        "input_source_ids": [
+          "S011"
+        ],
+        "period": "2026-07-26",
+        "notes": ""
+      },
+      "NVDA.quarter.revenue": {
+        "value": 115844000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.gross_profit": {
+        "value": 86676000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.gross_profit.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.operating_income": {
+        "value": 77520000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.operating_income.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.net_income": {
+        "value": 65287000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.eps": {
+        "value": 2.7,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.eps.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.current_assets": {
+        "value": 221994000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.current_assets.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.current_liabilities": {
+        "value": 54361000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.current_liabilities.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.equity": {
+        "value": 266666000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.equity.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.assets": {
+        "value": 372188000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.assets.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.liabilities": {
+        "value": 105522000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.liabilities.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.cash": {
+        "value": 29089000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.cash.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.short_debt": {
+        "value": 0.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.short_debt.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.long_debt": {
+        "value": 32371000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.long_debt.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.receivables": {
+        "value": 81033000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.receivables.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.inventory": {
+        "value": 39724000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.inventory.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.short_investments": {
+        "value": 24423000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.short_investments.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.ocf": {
+        "value": 48253000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.ocf.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.capex": {
+        "value": 4422000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.capex.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.capital_principal": {
+        "value": 54000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "NVDA.quarter.capital_principal.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.revenue_yoy": {
+        "value": 1.032136968038452,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.revenue.current",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.gross_profit_yoy": {
+        "value": 1.071160601209109,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.gross_profit.current",
+          "NVDA.quarter.gross_profit.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.operating_income_yoy": {
+        "value": 1.1527353512913079,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.operating_income.current",
+          "NVDA.quarter.operating_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.net_income_yoy": {
+        "value": 1.0459730492008776,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.net_income.current",
+          "NVDA.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.eps_yoy": {
+        "value": 1.076923076923077,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.eps.current",
+          "NVDA.quarter.eps.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.ocf_yoy": {
+        "value": 1.0317052631578947,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.ocf.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.capex_yoy": {
+        "value": 1.7012828344532682,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.capex.current",
+          "NVDA.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.gross_margin": {
+        "value": 0.748213114188046,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.gross_profit.current",
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.gross_margin_prior": {
+        "value": 0.7341157071185489,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.gross_profit.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.operating_margin": {
+        "value": 0.6691757881288629,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.operating_income.current",
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.operating_margin_prior": {
+        "value": 0.6316878925025436,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.operating_income.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.net_margin": {
+        "value": 0.5635768792514071,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.net_income.current",
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.net_margin_prior": {
+        "value": 0.5597656387046978,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.net_income.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.capex_intensity": {
+        "value": 0.03817202444666966,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.capex.current",
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.capex_intensity_prior": {
+        "value": 0.02871627547977406,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.capex.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.cash_conversion": {
+        "value": 0.7390904774304226,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.cash_conversion_prior": {
+        "value": 0.7442807897210906,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.ocf.prior_year",
+          "NVDA.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.fcf": {
+        "value": 43831000000.0,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.capex.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "cash CAPEX only; not issuer-adjusted FCF"
+      },
+      "NVDA.quarter.fcf_prior": {
+        "value": 22113000000.0,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "NVDA.quarter.ocf.prior_year",
+          "NVDA.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.fcf_margin": {
+        "value": 0.3783622803080004,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.capex.current",
+          "NVDA.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.fcf_margin_prior": {
+        "value": 0.38790653615408904,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "NVDA.quarter.ocf.prior_year",
+          "NVDA.quarter.capex.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "NVDA.quarter.current_ratio_prior": {
+        "value": 3.905263812455306,
+        "unit": "multiple",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.current_assets.prior_balance",
+          "NVDA.quarter.current_liabilities.prior_balance"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "prior fiscal year end",
+        "notes": ""
+      },
+      "NVDA.quarter.operating_income_share": {
+        "value": 1.1873726775621487,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.operating_income.current",
+          "NVDA.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Operating income / net income; not a profitability margin"
+      },
+      "NVDA.quarter.current_ratio": {
+        "value": 4.0836997111900075,
+        "unit": "multiple",
+        "formula": "ratio",
+        "input_keys": [
+          "NVDA.quarter.current_assets.current",
+          "NVDA.quarter.current_liabilities.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.debt_equity": {
+        "value": 0.1213915534788837,
+        "unit": "ratio",
+        "formula": "debt_equity",
+        "input_keys": [
+          "NVDA.quarter.short_debt.current",
+          "NVDA.quarter.long_debt.current",
+          "NVDA.quarter.equity.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Interest-bearing debt lines only; leases excluded"
+      },
+      "NVDA.quarter.debt": {
+        "value": 32371000000.0,
+        "unit": "USD",
+        "formula": "sum",
+        "input_keys": [
+          "NVDA.quarter.short_debt.current",
+          "NVDA.quarter.long_debt.current"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "excludes leases"
+      },
+      "NVDA.quarter.receivables_growth_since_fy": {
+        "value": 1.106613632818593,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.receivables.current",
+          "NVDA.quarter.receivables.prior_balance"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.quarter.inventory_growth_since_fy": {
+        "value": 0.8560014951175068,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "NVDA.quarter.inventory.current",
+          "NVDA.quarter.inventory.prior_balance"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": ""
+      },
+      "NVDA.valuation.approx_ttm_eps": {
+        "value": 9.309999999999999,
+        "unit": "USD/share",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.eps",
+          "NVDA.quarter.eps.ytd",
+          "NVDA.quarter.eps.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Approximation: FY EPS + current YTD EPS - prior YTD EPS; weighted share denominators differ"
+      },
+      "MSFT.annual.2024-06-30.revenue": {
+        "value": 245122000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.gross_profit": {
+        "value": 171008000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.gross_profit"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.operating_income": {
+        "value": 109433000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.operating_income"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.net_income": {
+        "value": 88136000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.ocf": {
+        "value": 118548000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.capex": {
+        "value": 44477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.eps": {
+        "value": 11.8,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.eps"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.assets": {
+        "value": 512163000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.equity": {
+        "value": 268477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.gross_margin": {
+        "value": 0.6976444382797138,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.gross_profit",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.operating_margin": {
+        "value": 0.44644299573273716,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.operating_income",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.net_margin": {
+        "value": 0.35955972944084985,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.net_income",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.capex_intensity": {
+        "value": 0.18144842160230415,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.cash_conversion": {
+        "value": 1.345057638195516,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2024-06-30.fcf": {
+        "value": 74071000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "MSFT.annual.2024-06-30.fcf_margin": {
+        "value": 0.3021801388696241,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.revenue": {
+        "value": 281724000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.gross_profit": {
+        "value": 193893000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.gross_profit"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.operating_income": {
+        "value": 128528000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.operating_income"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.net_income": {
+        "value": 101832000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.ocf": {
+        "value": 136162000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.ocf"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.capex": {
+        "value": 64551000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.eps": {
+        "value": 13.64,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.eps"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.assets": {
+        "value": 619003000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.equity": {
+        "value": 343479000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.gross_margin": {
+        "value": 0.6882374238616519,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.gross_profit",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.operating_margin": {
+        "value": 0.4562195624085985,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.operating_income",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.net_margin": {
+        "value": 0.3614601524896707,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.net_income",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.capex_intensity": {
+        "value": 0.22912850875324786,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.capex",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.cash_conversion": {
+        "value": 1.3371238903291696,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.ocf",
+          "MSFT.annual.2025-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.fcf": {
+        "value": 71611000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.ocf",
+          "MSFT.annual.2025-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "MSFT.annual.2025-06-30.fcf_margin": {
+        "value": 0.2541884965427156,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.ocf",
+          "MSFT.annual.2025-06-30.capex",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2025-06-30.revenue_growth": {
+        "value": 0.14932156232406713,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.revenue",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S014",
+          "S013"
+        ],
+        "period": "2025-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.revenue": {
+        "value": 331839000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.gross_profit": {
+        "value": 225465000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.gross_profit"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.operating_income": {
+        "value": 155237000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.operating_income"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.net_income": {
+        "value": 133749000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.ocf": {
+        "value": 182935000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.capex": {
+        "value": 115948000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.eps": {
+        "value": 17.95,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.eps"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.assets": {
+        "value": 758376000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.equity": {
+        "value": 442387000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.gross_margin": {
+        "value": 0.6794409337058032,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.gross_profit",
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.operating_margin": {
+        "value": 0.4678081840892722,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.operating_income",
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.net_margin": {
+        "value": 0.4030538905915218,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.net_income",
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.capex_intensity": {
+        "value": 0.34941040685392616,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.capex",
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.cash_conversion": {
+        "value": 1.367748543914347,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf",
+          "MSFT.annual.2026-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.fcf": {
+        "value": 66987000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf",
+          "MSFT.annual.2026-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "MSFT.annual.2026-06-30.fcf_margin": {
+        "value": 0.20186596512164032,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf",
+          "MSFT.annual.2026-06-30.capex",
+          "MSFT.annual.2026-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.annual.2026-06-30.revenue_growth": {
+        "value": 0.17788686799846665,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.revenue",
+          "MSFT.annual.2025-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S014"
+        ],
+        "period": "2026-06-30",
+        "notes": ""
+      },
+      "MSFT.quarter.revenue": {
+        "value": 92279000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.gross_profit": {
+        "value": 62559000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.gross_profit.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.operating_income": {
+        "value": 45915000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.operating_income.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.net_income": {
+        "value": 36629000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.eps": {
+        "value": 4.92,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.eps.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.current_assets": {
+        "value": 186137000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.current_assets.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.current_liabilities": {
+        "value": 151968000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.current_liabilities.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.equity": {
+        "value": 470509000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.equity.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.assets": {
+        "value": 779403000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.assets.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.liabilities": {
+        "value": 308894000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.liabilities.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.cash": {
+        "value": 20281000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.cash.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.short_debt": {
+        "value": 4391000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.short_debt.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.long_debt": {
+        "value": 31090000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.long_debt.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.inventory": {
+        "value": 1835000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.inventory.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.short_investments": {
+        "value": 44228000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.short_investments.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.ocf": {
+        "value": 58000000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.ocf.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.capex": {
+        "value": 39367000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.capex.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.shares": {
+        "value": 7427000000.0,
+        "unit": "shares",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.shares.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.receivables": {
+        "value": 62084000000.0,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.quarter.receivables.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.revenue_yoy": {
+        "value": 0.18804475171552526,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.gross_profit_yoy": {
+        "value": 0.1664926347193736,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.gross_profit.current",
+          "MSFT.quarter.gross_profit.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.operating_income_yoy": {
+        "value": 0.20953083427728458,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.operating_income.current",
+          "MSFT.quarter.operating_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.net_income_yoy": {
+        "value": 0.32010667819944505,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.net_income.current",
+          "MSFT.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.eps_yoy": {
+        "value": 0.32258064516129026,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.eps.current",
+          "MSFT.quarter.eps.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.ocf_yoy": {
+        "value": 0.2872583616308231,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.ocf.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.capex_yoy": {
+        "value": 1.029854594204393,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.gross_margin": {
+        "value": 0.6779332242438691,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.gross_profit.current",
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.gross_margin_prior": {
+        "value": 0.6904587179586213,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.gross_profit.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.operating_margin": {
+        "value": 0.4975671604590427,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.operating_income.current",
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.operating_margin_prior": {
+        "value": 0.48872838695557014,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.operating_income.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.net_margin": {
+        "value": 0.39693754808786397,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.net_income.current",
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.net_margin_prior": {
+        "value": 0.35722838051832684,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.net_income.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.capex_intensity": {
+        "value": 0.4266084374559759,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.capex_intensity_prior": {
+        "value": 0.24968779369922625,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.capex.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.cash_conversion": {
+        "value": 1.5834448114881652,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.cash_conversion_prior": {
+        "value": 1.623851227159693,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.fcf": {
+        "value": 18633000000.0,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.capex.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "cash CAPEX only; not issuer-adjusted FCF"
+      },
+      "MSFT.quarter.fcf_prior": {
+        "value": 25663000000.0,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.fcf_margin": {
+        "value": 0.20192026354858636,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.revenue.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.fcf_margin_prior": {
+        "value": 0.33039795038172853,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.quarter.capex.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior comparable quarter",
+        "notes": ""
+      },
+      "MSFT.quarter.current_ratio_prior": {
+        "value": 1.2303272619576484,
+        "unit": "multiple",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.current_assets.prior_balance",
+          "MSFT.quarter.current_liabilities.prior_balance"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "prior fiscal year end",
+        "notes": ""
+      },
+      "MSFT.quarter.operating_income_share": {
+        "value": 1.2535149744737777,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.operating_income.current",
+          "MSFT.quarter.net_income.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Operating income / net income; not a profitability margin"
+      },
+      "MSFT.quarter.current_ratio": {
+        "value": 1.2248433880817013,
+        "unit": "multiple",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.quarter.current_assets.current",
+          "MSFT.quarter.current_liabilities.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.debt_equity": {
+        "value": 0.07540982212880094,
+        "unit": "ratio",
+        "formula": "debt_equity",
+        "input_keys": [
+          "MSFT.quarter.short_debt.current",
+          "MSFT.quarter.long_debt.current",
+          "MSFT.quarter.equity.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Interest-bearing debt lines only; leases excluded"
+      },
+      "MSFT.quarter.debt": {
+        "value": 35481000000.0,
+        "unit": "USD",
+        "formula": "sum",
+        "input_keys": [
+          "MSFT.quarter.short_debt.current",
+          "MSFT.quarter.long_debt.current"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "excludes leases"
+      },
+      "MSFT.quarter.receivables_growth_since_fy": {
+        "value": -0.2323557050299223,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.receivables.current",
+          "MSFT.quarter.receivables.prior_balance"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.quarter.inventory_growth_since_fy": {
+        "value": 0.31352899069434503,
+        "unit": "ratio",
+        "formula": "growth",
+        "input_keys": [
+          "MSFT.quarter.inventory.current",
+          "MSFT.quarter.inventory.prior_balance"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": ""
+      },
+      "MSFT.valuation.approx_ttm_eps": {
+        "value": 19.15,
+        "unit": "USD/share",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.eps",
+          "MSFT.quarter.eps.current",
+          "MSFT.quarter.eps.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Approximation: FY EPS + current YTD EPS - prior YTD EPS; weighted share denominators differ"
+      },
+      "NVDA.valuation.approx_trailing_pe": {
+        "value": 16.172933117531553,
+        "unit": "multiple",
+        "formula": "price_eps",
+        "input_keys": [
+          "NVDA.close",
+          "NVDA.annual.2026-01-25.eps",
+          "NVDA.quarter.eps.ytd",
+          "NVDA.quarter.eps.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S017",
+          "S003",
+          "S012"
+        ],
+        "period": "2026-12-03",
+        "notes": "Approximate trailing GAAP EPS; not exact reported TTM EPS"
+      },
+      "NVDA.valuation.pb": {
+        "value": null,
+        "unit": "multiple",
+        "formula": "price_book",
+        "input_keys": [
+          "NVDA.close",
+          "NVDA.quarter.shares.current",
+          "NVDA.quarter.equity.current"
+        ],
+        "input_source_ids": [
+          "S017",
+          "S012"
+        ],
+        "period": "2026-12-03",
+        "notes": "Price / latest common book value per period-end share. Missing if no period-end shares."
+      },
+      "NVDA.quarter.fcf_yoy": {
+        "value": 0.9821372043594265,
+        "unit": "ratio",
+        "formula": "fcf_growth",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.capex.current",
+          "NVDA.quarter.ocf.prior_year",
+          "NVDA.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.quarter.gross_margin_delta_pp": {
+        "value": 0.014097407069497137,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "NVDA.quarter.gross_profit.current",
+          "NVDA.quarter.revenue.current",
+          "NVDA.quarter.gross_profit.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.quarter.operating_margin_delta_pp": {
+        "value": 0.03748789562631927,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "NVDA.quarter.operating_income.current",
+          "NVDA.quarter.revenue.current",
+          "NVDA.quarter.operating_income.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.quarter.net_margin_delta_pp": {
+        "value": 0.003811240546709338,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "NVDA.quarter.net_income.current",
+          "NVDA.quarter.revenue.current",
+          "NVDA.quarter.net_income.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.quarter.capex_intensity_delta_pp": {
+        "value": 0.009455748966895598,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "NVDA.quarter.capex.current",
+          "NVDA.quarter.revenue.current",
+          "NVDA.quarter.capex.prior_year",
+          "NVDA.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.quarter.cash_conversion_delta_pp": {
+        "value": -0.00519031229066802,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "NVDA.quarter.ocf.current",
+          "NVDA.quarter.net_income.current",
+          "NVDA.quarter.ocf.prior_year",
+          "NVDA.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.fcf_yoy": {
+        "value": -0.2739352375014612,
+        "unit": "ratio",
+        "formula": "fcf_growth",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.gross_margin_delta_pp": {
+        "value": -0.0125254937147522,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "MSFT.quarter.gross_profit.current",
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.gross_profit.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.operating_margin_delta_pp": {
+        "value": 0.008838773503472563,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "MSFT.quarter.operating_income.current",
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.operating_income.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.net_margin_delta_pp": {
+        "value": 0.03970916756953713,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "MSFT.quarter.net_income.current",
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.net_income.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.capex_intensity_delta_pp": {
+        "value": 0.17692064375674962,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.capex.prior_year",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "MSFT.quarter.cash_conversion_delta_pp": {
+        "value": -0.04040641567152781,
+        "unit": "pp",
+        "formula": "margin_delta",
+        "input_keys": [
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.net_income.current",
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Comparable prior-year quarter; pp means percentage points"
+      },
+      "NVDA.annual.2025-01-26.roe": {
+        "value": 1.1917746617063898,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.net_income",
+          "NVDA.annual.2025-01-26.equity",
+          "NVDA.annual.2024-01-28.equity"
+        ],
+        "input_source_ids": [
+          "S002",
+          "S001"
+        ],
+        "period": "2025-01-26",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "NVDA.annual.2025-01-26.roa": {
+        "value": 0.8219749730726502,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "NVDA.annual.2025-01-26.net_income",
+          "NVDA.annual.2025-01-26.assets",
+          "NVDA.annual.2024-01-28.assets"
+        ],
+        "input_source_ids": [
+          "S002",
+          "S001"
+        ],
+        "period": "2025-01-26",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "NVDA.annual.2026-01-25.roe": {
+        "value": 1.014850815653791,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.net_income",
+          "NVDA.annual.2026-01-25.equity",
+          "NVDA.annual.2025-01-26.equity"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S002"
+        ],
+        "period": "2026-01-25",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "NVDA.annual.2026-01-25.roa": {
+        "value": 0.7541802238665344,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.net_income",
+          "NVDA.annual.2026-01-25.assets",
+          "NVDA.annual.2025-01-26.assets"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S002"
+        ],
+        "period": "2026-01-25",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "NVDA.ttm.revenue": {
+        "value": 361808000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.revenue",
+          "NVDA.quarter.revenue.ytd",
+          "NVDA.quarter.revenue.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.ttm.operating_income": {
+        "value": 239090000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.operating_income",
+          "NVDA.quarter.operating_income.ytd",
+          "NVDA.quarter.operating_income.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.ttm.net_income": {
+        "value": 226257000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.net_income",
+          "NVDA.quarter.net_income.ytd",
+          "NVDA.quarter.net_income.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.ttm.ocf": {
+        "value": 158863000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.quarter.ocf.ytd",
+          "NVDA.quarter.ocf.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.ttm.capex": {
+        "value": 10140000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.capex",
+          "NVDA.quarter.capex.ytd",
+          "NVDA.quarter.capex.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.ttm.fcf": {
+        "value": 148723000000.0,
+        "unit": "USD",
+        "formula": "ttm_fcf",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.quarter.ocf.ytd",
+          "NVDA.quarter.ocf.prior_ytd",
+          "NVDA.annual.2026-01-25.capex",
+          "NVDA.quarter.capex.ytd",
+          "NVDA.quarter.capex.prior_ytd"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "NVDA.valuation.ttm_fcf_yield": {
+        "value": null,
+        "unit": "ratio",
+        "formula": "fcf_yield",
+        "input_keys": [
+          "NVDA.annual.2026-01-25.ocf",
+          "NVDA.quarter.ocf.ytd",
+          "NVDA.quarter.ocf.prior_ytd",
+          "NVDA.annual.2026-01-25.capex",
+          "NVDA.quarter.capex.ytd",
+          "NVDA.quarter.capex.prior_ytd",
+          "NVDA.close",
+          "NVDA.quarter.shares.current"
+        ],
+        "input_source_ids": [
+          "S003",
+          "S012",
+          "S017"
+        ],
+        "period": "2026-10-25",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.annual.2025-06-30.roe": {
+        "value": 0.3328082411153743,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.net_income",
+          "MSFT.annual.2025-06-30.equity",
+          "MSFT.annual.2024-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S014",
+          "S013"
+        ],
+        "period": "2025-06-30",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "MSFT.annual.2025-06-30.roa": {
+        "value": 0.18004784443662558,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "MSFT.annual.2025-06-30.net_income",
+          "MSFT.annual.2025-06-30.assets",
+          "MSFT.annual.2024-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S014",
+          "S013"
+        ],
+        "period": "2025-06-30",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "MSFT.annual.2026-06-30.roe": {
+        "value": 0.3403862745048138,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.net_income",
+          "MSFT.annual.2026-06-30.equity",
+          "MSFT.annual.2025-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S014"
+        ],
+        "period": "2026-06-30",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "MSFT.annual.2026-06-30.roa": {
+        "value": 0.19420798487562246,
+        "unit": "ratio",
+        "formula": "average_balance_return",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.net_income",
+          "MSFT.annual.2026-06-30.assets",
+          "MSFT.annual.2025-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S014"
+        ],
+        "period": "2026-06-30",
+        "notes": "Net income divided by average beginning and ending balance"
+      },
+      "MSFT.ttm.revenue": {
+        "value": 346445000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.revenue",
+          "MSFT.quarter.revenue.current",
+          "MSFT.quarter.revenue.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.ttm.operating_income": {
+        "value": 163191000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.operating_income",
+          "MSFT.quarter.operating_income.current",
+          "MSFT.quarter.operating_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.ttm.net_income": {
+        "value": 142631000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.net_income",
+          "MSFT.quarter.net_income.current",
+          "MSFT.quarter.net_income.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.ttm.ocf": {
+        "value": 195878000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf",
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.ocf.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.ttm.capex": {
+        "value": 135921000000.0,
+        "unit": "USD",
+        "formula": "ttm",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.capex",
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      },
+      "MSFT.ttm.fcf": {
+        "value": 59957000000.0,
+        "unit": "USD",
+        "formula": "ttm_fcf",
+        "input_keys": [
+          "MSFT.annual.2026-06-30.ocf",
+          "MSFT.quarter.ocf.current",
+          "MSFT.quarter.ocf.prior_year",
+          "MSFT.annual.2026-06-30.capex",
+          "MSFT.quarter.capex.current",
+          "MSFT.quarter.capex.prior_year"
+        ],
+        "input_source_ids": [
+          "S015",
+          "S016"
+        ],
+        "period": "2026-09-30",
+        "notes": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap"
+      }
+    },
+    "tables": {
+      "NVDA_annual": [
+        "2024-01-28",
+        "2025-01-26",
+        "2026-01-25"
+      ],
+      "NVDA_quarter_history": [
+        "2024-04-28",
+        "2024-07-28",
+        "2024-10-27",
+        "2025-04-27",
+        "2025-07-27",
+        "2025-10-26",
+        "2026-04-26",
+        "2026-07-26"
+      ],
+      "NVDA_quarter": "2026-10-25",
+      "NVDA_ttm_inputs": [
+        "NVDA.annual.2026-01-25.eps",
+        "NVDA.quarter.eps.ytd",
+        "NVDA.quarter.eps.prior_ytd"
+      ],
+      "MSFT_annual": [
+        "2024-06-30",
+        "2025-06-30",
+        "2026-06-30"
+      ],
+      "MSFT_quarter": "2026-09-30",
+      "MSFT_ttm_inputs": [
+        "MSFT.annual.2026-06-30.eps",
+        "MSFT.quarter.eps.current",
+        "MSFT.quarter.eps.prior_year"
+      ],
+      "market_comparison": {
+        "source_ids": [
+          "S017",
+          "S018"
+        ],
+        "first_date": "2025-12-03",
+        "last_date": "2026-12-03",
+        "observations": 252,
+        "stock_total_return": -0.15823837831825038,
+        "benchmark_total_return": 0.09250717552021115,
+        "excess_return": -0.25074555383846153,
+        "beta": 2.4247425278565164,
+        "correlation": 0.69499335314399,
+        "tracking_error": 0.4331175971421408,
+        "dates": [
+          "2025-12-03",
+          "2025-12-04",
+          "2025-12-05",
+          "2025-12-08",
+          "2025-12-09",
+          "2025-12-10",
+          "2025-12-11",
+          "2025-12-12",
+          "2025-12-15",
+          "2025-12-16",
+          "2025-12-17",
+          "2025-12-18",
+          "2025-12-19",
+          "2025-12-22",
+          "2025-12-23",
+          "2025-12-24",
+          "2025-12-26",
+          "2025-12-29",
+          "2025-12-30",
+          "2025-12-31",
+          "2026-01-02",
+          "2026-01-05",
+          "2026-01-06",
+          "2026-01-07",
+          "2026-01-08",
+          "2026-01-09",
+          "2026-01-12",
+          "2026-01-13",
+          "2026-01-14",
+          "2026-01-15",
+          "2026-01-16",
+          "2026-01-20",
+          "2026-01-21",
+          "2026-01-22",
+          "2026-01-23",
+          "2026-01-26",
+          "2026-01-27",
+          "2026-01-28",
+          "2026-01-29",
+          "2026-01-30",
+          "2026-02-02",
+          "2026-02-03",
+          "2026-02-04",
+          "2026-02-05",
+          "2026-02-06",
+          "2026-02-09",
+          "2026-02-10",
+          "2026-02-11",
+          "2026-02-12",
+          "2026-02-13",
+          "2026-02-17",
+          "2026-02-18",
+          "2026-02-19",
+          "2026-02-20",
+          "2026-02-23",
+          "2026-02-24",
+          "2026-02-25",
+          "2026-02-26",
+          "2026-02-27",
+          "2026-03-02",
+          "2026-03-03",
+          "2026-03-04",
+          "2026-03-05",
+          "2026-03-06",
+          "2026-03-09",
+          "2026-03-10",
+          "2026-03-11",
+          "2026-03-12",
+          "2026-03-13",
+          "2026-03-16",
+          "2026-03-17",
+          "2026-03-18",
+          "2026-03-19",
+          "2026-03-20",
+          "2026-03-23",
+          "2026-03-24",
+          "2026-03-25",
+          "2026-03-26",
+          "2026-03-27",
+          "2026-03-30",
+          "2026-03-31",
+          "2026-04-01",
+          "2026-04-02",
+          "2026-04-06",
+          "2026-04-07",
+          "2026-04-08",
+          "2026-04-09",
+          "2026-04-10",
+          "2026-04-13",
+          "2026-04-14",
+          "2026-04-15",
+          "2026-04-16",
+          "2026-04-17",
+          "2026-04-20",
+          "2026-04-21",
+          "2026-04-22",
+          "2026-04-23",
+          "2026-04-24",
+          "2026-04-27",
+          "2026-04-28",
+          "2026-04-29",
+          "2026-04-30",
+          "2026-05-01",
+          "2026-05-04",
+          "2026-05-05",
+          "2026-05-06",
+          "2026-05-07",
+          "2026-05-08",
+          "2026-05-11",
+          "2026-05-12",
+          "2026-05-13",
+          "2026-05-14",
+          "2026-05-15",
+          "2026-05-18",
+          "2026-05-19",
+          "2026-05-20",
+          "2026-05-21",
+          "2026-05-22",
+          "2026-05-26",
+          "2026-05-27",
+          "2026-05-28",
+          "2026-05-29",
+          "2026-06-01",
+          "2026-06-02",
+          "2026-06-03",
+          "2026-06-04",
+          "2026-06-05",
+          "2026-06-08",
+          "2026-06-09",
+          "2026-06-10",
+          "2026-06-11",
+          "2026-06-12",
+          "2026-06-15",
+          "2026-06-16",
+          "2026-06-17",
+          "2026-06-18",
+          "2026-06-22",
+          "2026-06-23",
+          "2026-06-24",
+          "2026-06-25",
+          "2026-06-26",
+          "2026-06-29",
+          "2026-06-30",
+          "2026-07-01",
+          "2026-07-02",
+          "2026-07-06",
+          "2026-07-07",
+          "2026-07-08",
+          "2026-07-09",
+          "2026-07-10",
+          "2026-07-13",
+          "2026-07-14",
+          "2026-07-15",
+          "2026-07-16",
+          "2026-07-17",
+          "2026-07-20",
+          "2026-07-21",
+          "2026-07-22",
+          "2026-07-23",
+          "2026-07-24",
+          "2026-07-27",
+          "2026-07-28",
+          "2026-07-29",
+          "2026-07-30",
+          "2026-07-31",
+          "2026-08-03",
+          "2026-08-04",
+          "2026-08-05",
+          "2026-08-06",
+          "2026-08-07",
+          "2026-08-10",
+          "2026-08-11",
+          "2026-08-12",
+          "2026-08-13",
+          "2026-08-14",
+          "2026-08-17",
+          "2026-08-18",
+          "2026-08-19",
+          "2026-08-20",
+          "2026-08-21",
+          "2026-08-24",
+          "2026-08-25",
+          "2026-08-26",
+          "2026-08-27",
+          "2026-08-28",
+          "2026-08-31",
+          "2026-09-01",
+          "2026-09-02",
+          "2026-09-03",
+          "2026-09-04",
+          "2026-09-08",
+          "2026-09-09",
+          "2026-09-10",
+          "2026-09-11",
+          "2026-09-14",
+          "2026-09-15",
+          "2026-09-16",
+          "2026-09-17",
+          "2026-09-18",
+          "2026-09-21",
+          "2026-09-22",
+          "2026-09-23",
+          "2026-09-24",
+          "2026-09-25",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-23",
+          "2026-11-24",
+          "2026-11-25",
+          "2026-11-27",
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
+        ],
+        "stock_index": [
+          100.0,
+          102.11604040828666,
+          101.57590236552124,
+          103.32442643121782,
+          103.00144744268066,
+          102.33878689153325,
+          100.75174378967928,
+          97.46074809788561,
+          98.16793747265999,
+          98.96424420767015,
+          95.1887629722188,
+          96.97070924691351,
+          100.78516599867744,
+          102.28867063888796,
+          105.36251580687934,
+          105.02839608200946,
+          106.09755702248552,
+          104.81121996692924,
+          104.43255435758044,
+          103.8534237376505,
+          105.16204226587222,
+          104.75554187654357,
+          104.26551155599746,
+          105.30682065564172,
+          103.04041442856723,
+          102.94019045370266,
+          102.98473633818158,
+          103.4692048209873,
+          101.98240275484989,
+          104.15970015211455,
+          103.70307497971464,
+          99.15914738051092,
+          102.08264379056644,
+          102.92905824779591,
+          104.50495208289118,
+          103.83671263315142,
+          104.97827982936418,
+          106.64885286243562,
+          107.20012311110777,
+          106.43166821692941,
+          103.35782304893803,
+          100.42319443297576,
+          96.99855255731934,
+          95.71221550176307,
+          103.24645833774072,
+          105.82469428659365,
+          104.98941203527092,
+          105.83027318518599,
+          104.09845169356254,
+          101.79863178791587,
+          103.00144744268066,
+          104.6775652526405,
+          104.63301936816158,
+          105.7021973694896,
+          106.66553837565675,
+          107.38945591578218,
+          108.89853945458503,
+          102.95690155820174,
+          98.66910852953882,
+          101.6148778818338,
+          100.26171346913317,
+          101.92671613403824,
+          102.09377599647318,
+          99.01993082848179,
+          101.70954001895802,
+          102.89007420105736,
+          103.59731475838763,
+          101.98792194046035,
+          100.37852059210711,
+          102.03246782493927,
+          101.31407800085032,
+          100.46205052332458,
+          99.43739281519754,
+          96.17403570358613,
+          97.8112803623452,
+          97.56625240643316,
+          99.50421164191592,
+          95.36098374237295,
+          93.28937832302744,
+          91.98070008182384,
+          97.12074237908804,
+          97.8725373513232,
+          98.78583034825293,
+          98.92505543070803,
+          99.18122412295278,
+          101.39761646249376,
+          102.41672086330641,
+          105.04521808204632,
+          105.4238922218211,
+          109.43346540707535,
+          110.74772254687127,
+          110.45814017605434,
+          112.31256948031962,
+          112.52418375765947,
+          111.31017618400607,
+          112.7692117135715,
+          111.17652146971733,
+          115.98244404211164,
+          120.62686005938541,
+          118.71117376614212,
+          116.52818657474735,
+          111.13754595340477,
+          110.51382679686598,
+          110.53052937093909,
+          109.42789503890899,
+          115.73740755577363,
+          117.78117819513929,
+          119.84165140857806,
+          122.2028391987405,
+          122.9490638028093,
+          125.76134051890922,
+          131.28007401680017,
+          125.47732851625865,
+          123.80667870935338,
+          122.8544016656851,
+          124.44709190953927,
+          122.24182324547904,
+          119.9140491338888,
+          119.65231007347768,
+          118.39375661534535,
+          119.31260291958948,
+          117.58069612370619,
+          124.94271818952969,
+          124.08512034383759,
+          119.59105308449968,
+          121.91039913521954,
+          114.35023233468205,
+          116.32390846375218,
+          116.07301157476441,
+          111.74097122653194,
+          114.22199444089199,
+          114.4004168307352,
+          118.44810395927779,
+          115.63813045819306,
+          114.09933544569428,
+          117.46684905854806,
+          116.32947883191854,
+          111.52910103641264,
+          110.94927945197814,
+          109.13171864880782,
+          107.34203527774726,
+          108.70240790040285,
+          111.55698699894837,
+          110.15757061657237,
+          108.62435450266592,
+          109.02578781896116,
+          109.79517252957157,
+          113.80385002009768,
+          113.05675531257869,
+          117.61738548585554,
+          113.47489973337301,
+          118.085705872277,
+          118.47598139138755,
+          115.63255155960073,
+          113.07348347792974,
+          113.33552110325023,
+          115.57122632721486,
+          118.23066340099213,
+          116.3908040643044,
+          115.32033796865308,
+          109.56101233636083,
+          109.83977812703237,
+          105.9370399967789,
+          108.7414345992713,
+          111.9249639845415,
+          115.20883677064005,
+          118.1637678004399,
+          122.22261272616718,
+          122.09438336280311,
+          124.86533016501939,
+          121.29153379106462,
+          121.26365635895486,
+          124.93780466416395,
+          125.61242487253837,
+          125.53436294437547,
+          125.45073064804623,
+          122.51253631402341,
+          121.29710415923098,
+          120.90125827195408,
+          119.71371207969739,
+          116.23469726883057,
+          118.78263314459481,
+          116.89258931185395,
+          127.10660575715038,
+          121.29153379106462,
+          123.09236642888389,
+          121.23020855867875,
+          125.11621852358117,
+          127.36865191289684,
+          128.43353910995583,
+          125.85216396434146,
+          124.70363594052723,
+          121.8793569150704,
+          121.84028756407203,
+          117.74899289790855,
+          118.4243637837694,
+          119.38997388324782,
+          122.42635342032548,
+          124.0617555070724,
+          126.91394608634292,
+          127.74559437619725,
+          125.8701887544418,
+          125.35110380300038,
+          125.62460632084093,
+          127.7400154776049,
+          126.81906215814318,
+          127.47210038878269,
+          128.85633261291042,
+          130.58103972926475,
+          133.3439167485019,
+          133.53370166575334,
+          132.54575891105358,
+          128.6442321012896,
+          127.97444011402109,
+          126.32230133149713,
+          127.55024762120541,
+          123.52034643083564,
+          121.24863427880025,
+          119.51835679427957,
+          121.17049557680352,
+          120.82444178598458,
+          123.89431177546827,
+          118.44668790856475,
+          117.74899289790855,
+          120.56210559575472,
+          121.64493227865421,
+          120.21605180493577,
+          119.2560206040497,
+          114.22143143277717,
+          112.78138463144806,
+          115.36566012189637,
+          111.70414537756689,
+          101.36148157803326,
+          104.17459427587944,
+          99.72607096086035,
+          94.26728929677215,
+          96.96877284021556,
+          92.760261590631,
+          90.89601376606024,
+          87.15077289071569,
+          86.77122864749073,
+          84.25952149087279,
+          81.47989071500666,
+          70.06556229497122,
+          92.1239600557685,
+          86.72658039790001,
+          83.33297221196675,
+          83.99718530064293,
+          85.14699288835446,
+          87.44659953335157,
+          84.81906625274765,
+          84.17616216817495
+        ],
+        "benchmark_index": [
+          100.0,
+          100.0731060952207,
+          100.263205397366,
+          99.96198555216436,
+          99.87569077095988,
+          100.53810199653432,
+          100.77204330543833,
+          99.68854133223229,
+          99.537935920126,
+          99.26596212140826,
+          98.17367370487239,
+          98.91502760557962,
+          99.81153349687183,
+          100.43335027174376,
+          100.8923742783096,
+          101.24727802931804,
+          101.23700312279578,
+          100.8762357289081,
+          100.7530541234986,
+          100.00657630101381,
+          100.18990084038631,
+          100.857174379056,
+          101.45698896164717,
+          101.12995104579875,
+          101.11968516026553,
+          101.78842912014956,
+          101.94827202503794,
+          101.74444277756614,
+          101.24433718688937,
+          101.52005469606078,
+          101.43498676936642,
+          99.37010041894375,
+          100.5169297352457,
+          101.0419603186538,
+          101.07861259714365,
+          101.5919068738042,
+          101.99667865225341,
+          101.98640374573115,
+          101.7840268774956,
+          101.48045255415322,
+          101.98494234550587,
+          101.12261698170516,
+          100.63279531853969,
+          99.375964061823,
+          101.28246890758258,
+          101.77082917052276,
+          101.50245474643398,
+          101.47899115392794,
+          99.91126053076432,
+          99.98164228729343,
+          100.14296463438518,
+          100.64745442573782,
+          100.38201182308866,
+          101.107948853518,
+          100.07550567830665,
+          100.80290410896129,
+          101.65352022898156,
+          101.0888875036659,
+          100.60345906216536,
+          100.6606611536997,
+          99.77340177617862,
+          100.47732759333815,
+          99.91711515265453,
+          98.60748404705745,
+          99.47129787405058,
+          99.31142790619506,
+          99.18678490056028,
+          97.68063154861785,
+          97.12775317202782,
+          98.11621000465573,
+          98.37430952222226,
+          97.00163072418967,
+          96.76258353548619,
+          95.37540800805827,
+          96.37685506491098,
+          96.0533353347901,
+          96.58862278274238,
+          94.8636743625025,
+          93.24606669090907,
+          92.93430130951383,
+          95.63570864695177,
+          96.35626916791028,
+          96.44304206153416,
+          96.8988997009452,
+          96.94154191616092,
+          99.4106046597558,
+          99.98411403829175,
+          99.91794508364667,
+          100.8943769378776,
+          102.12376634591939,
+          102.92962933928743,
+          103.18255983013117,
+          104.42959429274498,
+          104.2207583963532,
+          103.53843784795646,
+          104.5869383836679,
+          104.18106604455521,
+          104.98839043814854,
+          105.1692793104789,
+          104.65752762294503,
+          104.64134396859829,
+          105.68249239823805,
+          105.9751332828579,
+          105.58690599831722,
+          106.4339498066757,
+          107.91331984214352,
+          107.58244800595097,
+          108.47065458732177,
+          108.71770339330817,
+          108.55300719631359,
+          109.1603452837683,
+          110.02208428328106,
+          108.69859693851086,
+          108.62212601437639,
+          107.89860660901113,
+          109.00446259307067,
+          109.22063255355603,
+          109.65004065308713,
+          110.37796230110636,
+          110.35883780433096,
+          110.96764631299999,
+          111.24411256426214,
+          111.54703737639328,
+          111.69851782443693,
+          110.91471114928393,
+          111.33381727932563,
+          108.46036163882142,
+          108.7059400235935,
+          108.38684057810467,
+          106.67805777023342,
+          108.49124950531152,
+          109.07799267477648,
+          111.00147502191875,
+          110.33973134953365,
+          108.96182037785495,
+          110.09469422410429,
+          109.74823411884196,
+          108.15446892129448,
+          108.10433928517142,
+          108.26061889938701,
+          107.47775040709469,
+          109.24842622080368,
+          110.09912352972538,
+          109.95021406355954,
+          109.80573390301481,
+          110.76405161124336,
+          110.23771298442372,
+          109.8971435850078,
+          110.82745112225163,
+          111.30513053416253,
+          110.4529628040265,
+          110.84514128176887,
+          111.28449051122757,
+          110.68148249851447,
+          109.5860457568019,
+          109.40913514064037,
+          110.32175251836696,
+          110.19347405414705,
+          108.83266687769768,
+          108.94323714042226,
+          108.96683604776398,
+          109.22778619786872,
+          107.54704964493838,
+          109.35015591426416,
+          110.13746273316663,
+          111.70614958116902,
+          113.72009440645455,
+          113.49304513318091,
+          113.3117052113983,
+          114.00464346390102,
+          113.97073356608087,
+          113.60657428031226,
+          113.89111431676969,
+          114.68579128372193,
+          114.45874201044829,
+          113.91765406654008,
+          113.14805544913294,
+          113.385415712885,
+          112.43299773149188,
+          112.89298698388554,
+          112.56125815373372,
+          112.92099715487026,
+          112.94606648342632,
+          113.6861845086344,
+          113.42817520095832,
+          113.08907622275673,
+          112.31210745729983,
+          112.81042689214568,
+          113.99137358901582,
+          113.55202435955714,
+          112.92837632390908,
+          112.40351713929282,
+          111.72973946752168,
+          112.68215744891482,
+          112.17940870844785,
+          111.66486953529909,
+          111.1724408062996,
+          112.43299773149188,
+          112.5776943957737,
+          114.3232106710362,
+          114.30547540657372,
+          113.48222896731596,
+          113.38911431839347,
+          114.00543731093698,
+          113.1570674171889,
+          112.94867354926033,
+          112.71662664805577,
+          112.91763232595648,
+          113.75270528185223,
+          114.51978704331582,
+          115.1494159947007,
+          114.87302191135092,
+          114.38676353885823,
+          115.0725571680373,
+          115.00308653140175,
+          114.98978959354942,
+          113.74678751303871,
+          114.0704696209624,
+          112.80826185477488,
+          113.28565259503634,
+          113.66549938075421,
+          114.26261668762092,
+          112.91320302033539,
+          112.32347390349652,
+          113.12159688826395,
+          113.75565514526996,
+          114.14732844762581,
+          113.71131698411376,
+          111.69532439431501,
+          111.16028953405599,
+          111.49283927421091,
+          113.33442908280267,
+          108.33731534824761,
+          108.67577383622701,
+          111.24749543515402,
+          110.8380868683357,
+          112.29982989120958,
+          111.90224784102925,
+          111.49579815861767,
+          109.36452634981285,
+          108.25454777375973,
+          107.92347747580818,
+          105.80550260485569,
+          101.9538379752787,
+          106.75437533755414,
+          106.23560532054326,
+          105.92817903487867,
+          107.64561297124406,
+          108.32548883160962,
+          109.23150284535527,
+          109.20342050645817,
+          109.25071755202111
+        ]
+      }
+    },
+    "warnings": []
+  },
+  "metrics": {
+    "risk.total_return": {
+      "value": -0.15823837831825038,
+      "unit": "ratio",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "risk.annual_volatility": {
+      "value": 0.5237905463610878,
+      "unit": "ratio",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "risk.max_drawdown": {
+      "value": 0.47529678709610323,
+      "unit": "ratio",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "risk.var95": {
+      "value": 0.04340068587357826,
+      "unit": "ratio",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "risk.cvar95": {
+      "value": 0.05999379549814194,
+      "unit": "ratio",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "risk.sharpe": {
+      "value": null,
+      "unit": "ratio",
+      "notes": "Unavailable or incompatible input",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "missing"
+    },
+    "risk.close": {
+      "value": 150.57000732421875,
+      "unit": "USD/share",
+      "notes": "Daily adjusted closes; 252 annualization; empirical worst ceil(5%) tail",
+      "input_source_ids": [
+        "S017"
+      ],
+      "status": "available"
+    },
+    "financial.revenue": {
+      "value": 215938000000,
+      "unit": "USD",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.revenue_growth": {
+      "value": 0.654735357900948,
+      "unit": "ratio",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.gross_margin": {
+      "value": 0.7106808435754708,
+      "unit": "ratio",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.net_margin": {
+      "value": 0.5560253406070261,
+      "unit": "ratio",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.eps": {
+      "value": 4.9,
+      "unit": "USD/share",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.pe": {
+      "value": null,
+      "unit": "ratio",
+      "notes": "Unavailable or incompatible input",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "missing"
+    },
+    "financial.pb": {
+      "value": null,
+      "unit": "ratio",
+      "notes": "Unavailable or incompatible input",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "missing"
+    },
+    "financial.ocf": {
+      "value": 102718000000,
+      "unit": "USD",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.capex": {
+      "value": 6042000000,
+      "unit": "USD",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.fcf": {
+      "value": 96676000000,
+      "unit": "USD",
+      "notes": "Dated source snapshot; not independently reverified; CAPEX normalized positive",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "available"
+    },
+    "financial.debt_equity": {
+      "value": null,
+      "unit": "ratio",
+      "notes": "Unavailable or incompatible input",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "missing"
+    },
+    "financial.current_ratio": {
+      "value": null,
+      "unit": "ratio",
+      "notes": "Unavailable or incompatible input",
+      "input_source_ids": [
+        "S035"
+      ],
+      "status": "missing"
+    },
+    "valuation.current_fy_consensus_multiple": {
+      "value": 16.12751277542932,
+      "unit": "multiple",
+      "input_source_ids": [
+        "S017",
+        "S036"
+      ],
+      "status": "available",
+      "notes": "Close 2026-12-03 divided by vendor normalized EPS consensus (0y) from 2026-11-18; not current consensus, not GAAP trailing P/E."
+    },
+    "valuation.next_fy_consensus_multiple": {
+      "value": 9.490792999884572,
+      "unit": "multiple",
+      "input_source_ids": [
+        "S017",
+        "S036"
+      ],
+      "status": "available",
+      "notes": "Close 2026-12-03 divided by vendor normalized EPS consensus (+1y) from 2026-11-18; not current consensus, not GAAP trailing P/E."
+    }
+  },
+  "audit": {
+    "status": "pass",
+    "metric_records": 263,
+    "available_metric_records": 261,
+    "formula_errors": [],
+    "semantic_screen": {
+      "supported": 20,
+      "partial": 19,
+      "unsupported": 0,
+      "not_applicable": 5,
+      "unreviewed": 0
+    },
+    "method": "same-model initial and repair review, deterministic metric sections; not independent assurance",
+    "elapsed_seconds": 98.95,
+    "annual_crosscheck_matches": 42,
+    "repaired_claims_accepted": 8,
+    "editorial_changes": 4,
+    "legacy_metric_records_recalculated": 21
+  },
+  "selected_metrics": [],
+  "selected_modules": [
+    "macro_analysis",
+    "industry_analysis",
+    "fundamental_analysis",
+    "financial_statement_analysis",
+    "growth_and_profitability_analysis",
+    "cash_flow_analysis",
+    "solvency_analysis",
+    "valuation_analysis",
+    "market_and_risk_analysis",
+    "peer_comparison",
+    "cross_company_factor_analysis",
+    "earnings_call_analysis",
+    "management_guidance",
+    "scenario_analysis",
+    "evidence_review"
+  ],
+  "peer": null,
+  "insights": [
+    {
+      "text": "Quarterly revenue grew 103.2% YoY; cash CAPEX changed +170.1% and FCF changed +98.2%. Cash CAPEX growth outpaced revenue growth, a signal to monitor rather than proof of future investment returns.",
+      "metric_keys": [
+        "NVDA.quarter.revenue_yoy",
+        "NVDA.quarter.capex_yoy",
+        "NVDA.quarter.fcf_yoy"
+      ],
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "text": "Gross margin changed +1.4pp YoY, operating margin +3.7pp; current cash FCF margin is 37.8%. Different changes distinguish accounting profitability from cash conversion.",
+      "metric_keys": [
+        "NVDA.quarter.gross_margin_delta_pp",
+        "NVDA.quarter.operating_margin_delta_pp",
+        "NVDA.quarter.fcf_margin"
+      ],
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "text": "Receivables changed +110.7% and inventory +85.6% since fiscal year end; current ratio 4.08x. Monitor collection and inventory turnover; period-end balances are not directly comparable with YoY flow growth.",
+      "metric_keys": [
+        "NVDA.quarter.receivables_growth_since_fy",
+        "NVDA.quarter.inventory_growth_since_fy",
+        "NVDA.quarter.current_ratio"
+      ],
+      "source_ids": [
+        "S012"
+      ]
+    }
+  ],
+  "na": {
+    "metrics": [
+      {
+        "metric_key": "NVDA.valuation.pb",
+        "reason": "Price / latest common book value per period-end share. Missing if no period-end shares.",
+        "source_ids": [
+          "S017",
+          "S012"
+        ]
+      },
+      {
+        "metric_key": "NVDA.valuation.ttm_fcf_yield",
+        "reason": "Latest reported fiscal year + current YTD - comparable prior YTD; cash CAPEX definitions; yield uses latest known shares and price, not exact contemporaneous market cap",
+        "source_ids": [
+          "S003",
+          "S012",
+          "S017"
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "claim_id": "macro_analysis:0",
+        "section": "macro_analysis",
+        "reason": "No macro dataset (rates, GDP, power/capex cycle indices, semiconductor cycle series) was supplied; the macro leg of the causal chain is unverified here.",
+        "source_ids": [
+          "S017"
+        ]
+      },
+      {
+        "claim_id": "macro_analysis:1",
+        "section": "macro_analysis",
+        "reason": "Market expectations beyond vendor consensus (S030) and news headlines (S031) are not available as verified data; both are third-party and dated 2026-11-18, before the 2026-11-23 CEO announcement.",
+        "source_ids": [
+          "S030",
+          "S031",
+          "S020"
+        ]
+      },
+      {
+        "claim_id": "industry_analysis:1",
+        "section": "industry_analysis",
+        "reason": "No source in this dataset quantifies third-party (AMD/custom ASIC) share, so competition pressure can only be monitored, not measured, from supplied evidence.",
+        "source_ids": [
+          "S019"
+        ]
+      },
+      {
+        "claim_id": "valuation_analysis:1",
+        "section": "valuation_analysis",
+        "reason": "P/B unavailable because actual shares outstanding at the latest financial statement date were not established.",
+        "source_ids": []
+      },
+      {
+        "claim_id": "historical_market_risk:2",
+        "section": "historical_market_risk",
+        "reason": "Risk-free series was unavailable; Sharpe is not reported.",
+        "source_ids": []
+      },
+      {
+        "claim_id": "missing_data:0",
+        "section": "missing_data",
+        "reason": "No customer-concentration percentages: the 10-Q/10-K extracts returned XBRL tag metadata only, not the revenue/AR concentration values.",
+        "source_ids": [
+          "S021",
+          "S024"
+        ]
+      },
+      {
+        "claim_id": "missing_data:1",
+        "section": "missing_data",
+        "reason": "No DSO, receivables aging, inventory turns, purchase-commitment balance at 2026-10-25, or lease-adjusted leverage; the debt ratios provided explicitly exclude leases.",
+        "source_ids": [
+          "S012"
+        ]
+      },
+      {
+        "claim_id": "missing_data:2",
+        "section": "missing_data",
+        "reason": "No macro series, no risk-free rate (Sharpe unavailable), no peer multiples, and no verified competitor share data are present in the evidence.",
+        "source_ids": [
+          "S017"
+        ]
+      },
+      {
+        "claim_id": "missing_data:3",
+        "section": "missing_data",
+        "reason": "No source establishes any purchase relationship between NVIDIA and Microsoft; index membership is not evidence of issuer-to-issuer revenue.",
+        "source_ids": [
+          "S015",
+          "S016"
+        ]
+      }
+    ],
+    "depth_warnings": []
+  },
+  "artifacts": [],
+  "read_errors": [],
+  "demo_notice": "Curated snapshot of a real completed run; source excerpts are shortened and no live API is connected."
+}

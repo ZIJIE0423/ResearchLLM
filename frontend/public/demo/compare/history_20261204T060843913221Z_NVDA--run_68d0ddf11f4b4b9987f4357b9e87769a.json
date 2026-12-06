@@ -1,0 +1,892 @@
+{
+  "left": {
+    "run_id": "history_20261204T060843913221Z_NVDA",
+    "batch_id": "import_20261204T060843913221Z",
+    "parent_id": null,
+    "ticker": "NVDA",
+    "as_of": "2026-12-03",
+    "status": "succeeded",
+    "created_at": "2026-12-04T06:08:43.913221+00:00",
+    "started_at": null,
+    "finished_at": null,
+    "duration_seconds": null,
+    "version": 1,
+    "imported": true,
+    "cancel_requested": false,
+    "error": null
+  },
+  "right": {
+    "run_id": "run_68d0ddf11f4b4b9987f4357b9e87769a",
+    "batch_id": "batch_427d8f85bb334311865468c932735211",
+    "parent_id": null,
+    "ticker": "NVDA",
+    "as_of": "2026-12-03",
+    "status": "succeeded",
+    "created_at": "2026-12-04T09:29:14.642795+00:00",
+    "started_at": "2026-12-04T09:29:15.110927+00:00",
+    "finished_at": "2026-12-04T09:30:29.995284+00:00",
+    "duration_seconds": 74.879,
+    "version": 1,
+    "imported": false,
+    "cancel_requested": false,
+    "error": null
+  },
+  "metrics": [
+    {
+      "metric_key": "MSFT.annual.2024-06-30.assets",
+      "status": "unchanged",
+      "left": {
+        "value": 512163000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 512163000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.assets"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.capex",
+      "status": "unchanged",
+      "left": {
+        "value": 44477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 44477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.capex_intensity",
+      "status": "unchanged",
+      "left": {
+        "value": 0.18144842160230415,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 0.18144842160230415,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0.0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.cash_conversion",
+      "status": "unchanged",
+      "left": {
+        "value": 1.345057638195516,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 1.345057638195516,
+        "unit": "ratio",
+        "formula": "ratio",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.net_income"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0.0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.eps",
+      "status": "unchanged",
+      "left": {
+        "value": 11.8,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.eps"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 11.8,
+        "unit": "USD/share",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.eps"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0.0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.equity",
+      "status": "unchanged",
+      "left": {
+        "value": 268477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 268477000000,
+        "unit": "USD",
+        "formula": "identity",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.equity"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.fcf",
+      "status": "unchanged",
+      "left": {
+        "value": 74071000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "right": {
+        "value": 74071000000,
+        "unit": "USD",
+        "formula": "subtract",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": "cash CAPEX definition; no lease principal adjustment"
+      },
+      "delta": 0,
+      "relative_change": 0.0
+    },
+    {
+      "metric_key": "MSFT.annual.2024-06-30.fcf_margin",
+      "status": "unchanged",
+      "left": {
+        "value": 0.3021801388696241,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "right": {
+        "value": 0.3021801388696241,
+        "unit": "ratio",
+        "formula": "fcf_margin",
+        "input_keys": [
+          "MSFT.annual.2024-06-30.ocf",
+          "MSFT.annual.2024-06-30.capex",
+          "MSFT.annual.2024-06-30.revenue"
+        ],
+        "input_source_ids": [
+          "S013"
+        ],
+        "period": "2024-06-30",
+        "notes": ""
+      },
+      "delta": 0.0,
+      "relative_change": 0.0
+    }
+  ],
+  "claims": {
+    "added": [
+      {
+        "claim_id": "financial_analysis:1",
+        "section": "financial_analysis",
+        "type": "inference",
+        "text": "Cash conversion near three-quarters, with receivables and inventory growing materially versus the prior-year comparable quarter, suggests the OCF lag reflects working-capital build rather than margin erosion; an alternative reading is softer end-demand, monitored conditionally.",
+        "source_ids": [
+          "S012"
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "claim_id": "bear_case:2",
+        "section": "bear_case",
+        "type": "inference",
+        "text": "Falsifiers for the bear case: receivables growth normalizing to revenue growth, commitments stabilizing or falling relative to revenue, and margins holding at or above the guided 71–72% floor.",
+        "source_ids": [
+          "S012",
+          "S033",
+          "S019"
+        ]
+      },
+      {
+        "claim_id": "bull_case:2",
+        "section": "bull_case",
+        "type": "inference",
+        "text": "Confirming indicators to monitor: gross margin holding at or above the guided 71–72%, receivables growth decelerating below revenue growth, and cash conversion stabilizing.",
+        "source_ids": [
+          "S019",
+          "S012"
+        ]
+      },
+      {
+        "claim_id": "macro_analysis:1",
+        "section": "macro_analysis",
+        "type": "missing",
+        "text": "Market expectations beyond vendor consensus (S030) and news headlines (S031) are not available as verified data; both are third-party and dated 2026-11-18, before the 2026-11-23 CEO announcement.",
+        "source_ids": [
+          "S030",
+          "S031",
+          "S020"
+        ]
+      },
+      {
+        "claim_id": "missing_data:1",
+        "section": "missing_data",
+        "type": "missing",
+        "text": "No DSO, receivables aging, inventory turns, purchase-commitment balance at 2026-10-25, or lease-adjusted leverage; the debt ratios provided explicitly exclude leases.",
+        "source_ids": [
+          "S012"
+        ]
+      },
+      {
+        "claim_id": "missing_data:2",
+        "section": "missing_data",
+        "type": "missing",
+        "text": "No macro series, no risk-free rate (Sharpe unavailable), no peer multiples, and no verified competitor share data are present in the evidence.",
+        "source_ids": [
+          "S017"
+        ]
+      },
+      {
+        "claim_id": "missing_data:3",
+        "section": "missing_data",
+        "type": "missing",
+        "text": "No source establishes any purchase relationship between NVIDIA and Microsoft; index membership is not evidence of issuer-to-issuer revenue.",
+        "source_ids": [
+          "S015",
+          "S016"
+        ]
+      },
+      {
+        "claim_id": "recent_events:2",
+        "section": "recent_events",
+        "type": "inference",
+        "text": "The Q3 call (2026-11-17) still stated the board did not intend to reinstate Huang; the later announcement supersedes that statement, so the call transcript's governance narrative is stale and must not be quoted as current.",
+        "source_ids": [
+          "S029",
+          "S020"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "claim_id": "bear_case:0",
+        "left": {
+          "section": "bear_case",
+          "type": "inference",
+          "text": "Receivables and inventory increased markedly from fiscal year-end. Compare collection days and inventory turnover over matched periods before inferring slower collections or excess stock.",
+          "source_ids": [
+            "S012"
+          ]
+        },
+        "right": {
+          "section": "bear_case",
+          "type": "inference",
+          "text": "Falsifiable bear: inventory and receivables have built since fiscal year-end, and gross margin could undershoot guidance, reviving the inventory and excess purchase obligation provision mechanism that previously weighed on gross margin (notably the H20 charge).",
+          "source_ids": [
+            "S012",
+            "S026",
+            "S036"
+          ]
+        }
+      },
+      {
+        "claim_id": "bear_case:1",
+        "left": {
+          "section": "bear_case",
+          "type": "inference",
+          "text": "Commitment bear case: supply/capacity commitments of $279B and up-to-20-year data-center leases create downside payment obligations if AI demand or pricing weakens, and these sit largely outside the reported debt ratio.",
+          "source_ids": [
+            "S033",
+            "S012"
+          ]
+        },
+        "right": {
+          "section": "bear_case",
+          "type": "inference",
+          "text": "Ongoing independent-director investigations, national-security/export-control oversight, and China antitrust preliminary findings create compliance obligations and potential China-related restrictions that could affect operations.",
+          "source_ids": [
+            "S020",
+            "S035"
+          ]
+        }
+      },
+      {
+        "claim_id": "bull_case:0",
+        "left": {
+          "section": "bull_case",
+          "type": "inference",
+          "text": "The latest quarter shows positive cash FCF and a high current ratio. Cash plus disclosed short-term marketable debt securities exceeds lease-excluded debt; lease obligations and securities liquidity still matter.",
+          "source_ids": [
+            "S012"
+          ]
+        },
+        "right": {
+          "section": "bull_case",
+          "type": "inference",
+          "text": "Receivables declined versus the prior fiscal-year-end balance while quarterly revenue grew YoY. This is supportive of collection monitoring, but does not establish sales quality or rule out accounting concerns.",
+          "source_ids": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "claim_id": "bull_case:1",
+        "left": {
+          "section": "bull_case",
+          "type": "inference",
+          "text": "Demand-side bull case: a $130B quarterly guide excluding China, plus hyperscaler/neocloud named deployments (Azure, Google Cloud, OCI, CoreWeave, Nebius), supports multi-quarter revenue visibility.",
+          "source_ids": [
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "bull_case",
+          "type": "inference",
+          "text": "Second leg: purchase and supply commitments of ~$95.2B (FY2026) are converted into margin-accretive shipments, which would falsify the view that prepaid capacity exceeds real demand.",
+          "source_ids": [
+            "S025"
+          ]
+        }
+      },
+      {
+        "claim_id": "company_analysis:0",
+        "left": {
+          "section": "company_analysis",
+          "type": "fact",
+          "text": "Data Center revenue reached $107.6B in Q3 FY27, up 21% Q/Q and 110% Y/Y, driven by the Vera Rubin NVL72 ramp; Edge Computing and broader platform lines are far smaller.",
+          "source_ids": [
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "company_analysis",
+          "type": "fact",
+          "text": "Direct-customer concentration stayed high but rotated: FY2026 top two direct customers were 22% and 14%, versus Q2 FY2027 top customer at 16% and H1 three at 16/15/13%.",
+          "source_ids": [
+            "S022",
+            "S023"
+          ]
+        }
+      },
+      {
+        "claim_id": "company_analysis:1",
+        "left": {
+          "section": "company_analysis",
+          "type": "inference",
+          "text": "Management instability is real: the CFO became interim CEO at the Q3 call, then the board reinstated the founder as CEO days later while an independent-committee investigation continues — a governance overhang distinct from operating performance.",
+          "source_ids": [
+            "S029",
+            "S020"
+          ]
+        },
+        "right": {
+          "section": "company_analysis",
+          "type": "inference",
+          "text": "Faster growth in receivables than in the fiscal-year base, with several 10%+ receivable customers, implies revenue recognition is running ahead of collection and that customer credit quality drives cash timing.",
+          "source_ids": [
+            "S012",
+            "S030"
+          ]
+        }
+      },
+      {
+        "claim_id": "executive_summary:0",
+        "left": {
+          "section": "executive_summary",
+          "type": "fact",
+          "text": "Q3 FY27 (period ended 2026-10-25): revenue, operating income and EPS all rose sharply Y/Y with GAAP gross margin above 74%; GAAP and non-GAAP results are nearly identical, so quality gap is small this quarter.",
+          "source_ids": [
+            "S012",
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "executive_summary",
+          "type": "fact",
+          "text": "Through the quarter ended 2026-10-25 NVDA revenue and GAAP operating margin kept scaling year over year while cash conversion was roughly three-quarters, with receivables and inventory growth outpacing the fiscal-year-end base, making working-capital funding the key question rather than demand.",
+          "source_ids": [
+            "S012",
+            "S003"
+          ]
+        }
+      },
+      {
+        "claim_id": "executive_summary:1",
+        "left": {
+          "section": "executive_summary",
+          "type": "inference",
+          "text": "Demand visibility is contractually large (multi-hundred-billion supply/capacity commitments and a $130B±3% Q4 guide that excludes China DC compute), but commitments cut both ways: they lock in memory supply and also lock NVIDIA into payments if demand softens.",
+          "source_ids": [
+            "S019",
+            "S033"
+          ]
+        },
+        "right": {
+          "section": "executive_summary",
+          "type": "inference",
+          "text": "Approximate forward normalized multiples derived from the 2026-11-18 vendor consensus snapshot and the 2026-12-03 price sit well below realized earnings growth, which is consistent with the market pricing durability risks such as customer concentration and export controls rather than doubting current earnings; exact TTM P/E is unavailable.",
+          "source_ids": [
+            "S017",
+            "S051",
+            "S012"
+          ]
+        }
+      },
+      {
+        "claim_id": "financial_analysis:0",
+        "left": {
+          "section": "financial_analysis",
+          "type": "inference",
+          "text": "Receivables and inventory increased markedly from fiscal year-end. Compare collection days and inventory turnover over matched periods before inferring slower collections or excess stock.",
+          "source_ids": [
+            "S012"
+          ]
+        },
+        "right": {
+          "section": "financial_analysis",
+          "type": "fact",
+          "text": "Latest quarter GAAP gross and operating margins expanded versus the comparable prior-year quarter, while FCF margin narrowed because cash CAPEX more than doubled y/y; this is cash CAPEX, not total investment.",
+          "source_ids": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "claim_id": "future_outlook:0",
+        "left": {
+          "section": "future_outlook",
+          "type": "inference",
+          "text": "Monitoring indicators: quarterly receivables growth versus revenue growth, inventory versus next-quarter revenue guide, cash conversion (OCF/net income), gross margin versus the 71–72% Q4 guide, and total commitments versus revenue.",
+          "source_ids": [
+            "S012",
+            "S019",
+            "S033"
+          ]
+        },
+        "right": {
+          "section": "future_outlook",
+          "type": "inference",
+          "text": "Watch the separately observable conversion links: revenue, receivables, and cash from operations, rather than the narrative alone.",
+          "source_ids": [
+            "S012"
+          ]
+        }
+      },
+      {
+        "claim_id": "future_outlook:1",
+        "left": {
+          "section": "future_outlook",
+          "type": "inference",
+          "text": "Falsification of the demand thesis would include revenue missing the low end of guidance while commitments keep rising, or China Data Center compute revenue resuming without offsetting demand.",
+          "source_ids": [
+            "S019",
+            "S033"
+          ]
+        },
+        "right": {
+          "section": "future_outlook",
+          "type": "inference",
+          "text": "Monitoring indicators: days sales outstanding trend, inventory-to-revenue, net inventory provisions, realized gross margin versus the 71-72% guide, and direct-customer share; falsifiers are margin below guide or DSO continuing to rise alongside decelerating q/q revenue.",
+          "source_ids": [
+            "S012",
+            "S026",
+            "S019"
+          ]
+        }
+      },
+      {
+        "claim_id": "industry_analysis:0",
+        "left": {
+          "section": "industry_analysis",
+          "type": "inference",
+          "text": "Management reports substantial supply and capacity commitments, which support a supply-constraint hypothesis but do not independently establish that future demand exceeds available capacity.",
+          "source_ids": [
+            "S033"
+          ]
+        },
+        "right": {
+          "section": "industry_analysis",
+          "type": "fact",
+          "text": "Data Center was ~90% of FY2026 revenue and Q3 FY2027 Data Center revenue rose 110% y/y, so industry demand concentration in AI compute is extreme and tilts the thesis to one end market.",
+          "source_ids": [
+            "S024",
+            "S019"
+          ]
+        }
+      },
+      {
+        "claim_id": "industry_analysis:1",
+        "left": {
+          "section": "industry_analysis",
+          "type": "missing",
+          "text": "No source in this dataset quantifies third-party (AMD/custom ASIC) share, so competition pressure can only be monitored, not measured, from supplied evidence.",
+          "source_ids": [
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "industry_analysis",
+          "type": "inference",
+          "text": "Filing language about customers with in-house capability substituting their own solutions, plus export controls encouraging design-out, are the sourced competitive mechanisms; quantified rival share data is N/A.",
+          "source_ids": [
+            "S039",
+            "S034"
+          ]
+        }
+      },
+      {
+        "claim_id": "macro_analysis:0",
+        "left": {
+          "section": "macro_analysis",
+          "type": "missing",
+          "text": "No macro dataset (rates, GDP, power/capex cycle indices, semiconductor cycle series) was supplied; the macro leg of the causal chain is unverified here.",
+          "source_ids": [
+            "S017"
+          ]
+        },
+        "right": {
+          "section": "macro_analysis",
+          "type": "missing",
+          "text": "No macro dataset (rates, power/policy, hyperscaler budget guidance) was retrieved; the macro-to-revenue link is asserted only as unverified assumption, so macro drivers are N/A in this run.",
+          "source_ids": [
+            "S038"
+          ]
+        }
+      },
+      {
+        "claim_id": "missing_data:0",
+        "left": {
+          "section": "missing_data",
+          "type": "missing",
+          "text": "No customer-concentration percentages: the 10-Q/10-K extracts returned XBRL tag metadata only, not the revenue/AR concentration values.",
+          "source_ids": [
+            "S021",
+            "S024"
+          ]
+        },
+        "right": {
+          "section": "missing_data",
+          "type": "missing",
+          "text": "N/A in this run: macro series, exact TTM P/E and share count for a precise market cap, second-by-second price to 2026-12-03 is only latest observation, rival market-share data, detailed commitment balance as of 2026-10-25, and Sharpe.",
+          "source_ids": [
+            "S017",
+            "S037"
+          ]
+        }
+      },
+      {
+        "claim_id": "recent_events:0",
+        "left": {
+          "section": "recent_events",
+          "type": "fact",
+          "text": "On 2026-11-17 NVIDIA reported Q3 FY27 results and guided Q4 to $130B ±3% with gross margin 71–72%, explicitly assuming no China Data Center compute revenue.",
+          "source_ids": [
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "recent_events",
+          "type": "fact",
+          "text": "Q3 FY2027 (quarter ended 2026-10-25) reported revenue up 20% q/q and 103% y/y with Vera Rubin ramping, and guided Q4 to $130B ±3% excluding any China Data Center compute revenue.",
+          "source_ids": [
+            "S019"
+          ]
+        }
+      },
+      {
+        "claim_id": "recent_events:1",
+        "left": {
+          "section": "recent_events",
+          "type": "fact",
+          "text": "On 2026-11-23 the board reinstated Jensen Huang as President/CEO and director after an independent-committee investigation into a foreign intelligence effort, and formed a National Security and Export Control Committee plus a Chief Compliance Officer search; Jensen Huang had resigned on 2026-11-12 and Colette Kress had served as Interim CEO.",
+          "source_ids": [
+            "S020",
+            "S029"
+          ]
+        },
+        "right": {
+          "section": "recent_events",
+          "type": "fact",
+          "text": "On 2026-11-23 the Board reinstated Jensen Huang as CEO after Colette Kress served as interim CEO, disclosed a foreign-intelligence-target investigation and formed a National Security and Export Control Committee.",
+          "source_ids": [
+            "S020",
+            "S046"
+          ]
+        }
+      },
+      {
+        "claim_id": "valuation_analysis:2",
+        "left": {
+          "section": "valuation_analysis",
+          "type": "inference",
+          "text": "The dated analyst-consensus multiples are conditional on forecast earnings and should not be interpreted as current consensus or fair value.",
+          "source_ids": [
+            "S017",
+            "S036"
+          ]
+        },
+        "right": {
+          "section": "valuation_analysis",
+          "type": "inference",
+          "text": "The dated analyst-consensus multiples are conditional on forecast earnings and should not be interpreted as current consensus or fair value.",
+          "source_ids": [
+            "S017",
+            "S051"
+          ]
+        }
+      }
+    ],
+    "unchanged": [
+      "historical_market_risk:0",
+      "historical_market_risk:1",
+      "historical_market_risk:2",
+      "valuation_analysis:0",
+      "valuation_analysis:1"
+    ],
+    "method": "Exact claim ID, type, text, and source-ID comparison; no semantic equivalence is inferred."
+  },
+  "guidance": {
+    "added": [],
+    "removed": [
+      {
+        "claim_id": "management_guidance:2",
+        "section": "management_guidance",
+        "type": "inference",
+        "text": "Aggressive forward guidance (~75% FY28 revenue growth) appears in the transcript summary but not in the press-release figure set, so it should be treated as call-level commentary requiring the full transcript for exact wording.",
+        "source_ids": [
+          "S029"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "claim_id": "management_guidance:0",
+        "left": {
+          "section": "management_guidance",
+          "type": "fact",
+          "text": "Q4 FY27 guide: revenue $130B ±3% including an additional week, GAAP and non-GAAP gross margin 71–72%, opex ~$11.0B GAAP / ~$10.7B non-GAAP, full-year tax rate 16–18%.",
+          "source_ids": [
+            "S019"
+          ]
+        },
+        "right": {
+          "section": "management_guidance",
+          "type": "fact",
+          "text": "Q4 FY2027 guide contemplates GAAP and non-GAAP gross margins of 71-72%, a step-down from Q3 FY2027 GAAP gross margin of 74.8%; GAAP operating expenses are expected to be approximately $11.0 billion.",
+          "source_ids": [
+            "S019"
+          ]
+        }
+      },
+      {
+        "claim_id": "management_guidance:1",
+        "left": {
+          "section": "management_guidance",
+          "type": "inference",
+          "text": "The guided gross-margin step-down to 71–72% from the Q3 FY27 actual level implies an expected margin headwind in the fourth quarter; the release does not quantify the drivers, so it is the single most checkable near-term margin datapoint.",
+          "source_ids": [
+            "S019",
+            "S012"
+          ]
+        },
+        "right": {
+          "section": "management_guidance",
+          "type": "inference",
+          "text": "Management's explicit exclusion of China Data Center compute from guidance is a deliberate conservatism signal; guidance for FY2028 is not disclosed, so the growth durability runway is N/A.",
+          "source_ids": [
+            "S019"
+          ]
+        }
+      }
+    ],
+    "unchanged": [],
+    "method": "Exact claim ID, type, text, and source-ID comparison; no semantic equivalence is inferred."
+  },
+  "risks": {
+    "added": [],
+    "removed": [
+      {
+        "claim_id": "key_risks:2",
+        "section": "key_risks",
+        "type": "inference",
+        "text": "Estimate-staleness risk: consensus and price targets are dated 2026-11-18, before the 2026-11-23 reinstatement, so the forward multiple and the wide low–high estimate range may not reflect current expectations.",
+        "source_ids": [
+          "S030",
+          "S020"
+        ]
+      }
+    ],
+    "changed": [
+      {
+        "claim_id": "key_risks:0",
+        "left": {
+          "section": "key_risks",
+          "type": "fact",
+          "text": "Export-control and national-security risk is explicit: the Q4 outlook excludes China DC compute, and the board created a dedicated National Security and Export Control Committee.",
+          "source_ids": [
+            "S019",
+            "S020"
+          ]
+        },
+        "right": {
+          "section": "key_risks",
+          "type": "fact",
+          "text": "Export controls are disclosed to have disproportionately hit NVIDIA, spawned a multi-billion H20 charge, and regulators in China preliminarily found discrimination against Chinese customers.",
+          "source_ids": [
+            "S022",
+            "S035",
+            "S034"
+          ]
+        }
+      },
+      {
+        "claim_id": "key_risks:1",
+        "left": {
+          "section": "key_risks",
+          "type": "inference",
+          "text": "Governance/key-person risk: the founder-CEO resignation, interim-CFO-as-CEO period, subsequent reinstatement, and an ongoing independent investigation plus government inquiries create event risk in either direction.",
+          "source_ids": [
+            "S029",
+            "S020"
+          ]
+        },
+        "right": {
+          "section": "key_risks",
+          "type": "inference",
+          "text": "Customer concentration plus extended purchase commitments of ~$95.2B mean a single large customer's order change can hit both revenue and inventory write-downs simultaneously.",
+          "source_ids": [
+            "S025",
+            "S023"
+          ]
+        }
+      }
+    ],
+    "unchanged": [],
+    "method": "Exact claim ID, type, text, and source-ID comparison; no semantic equivalence is inferred."
+  },
+  "read_errors": {
+    "left": [],
+    "right": []
+  },
+  "demo_summary": {
+    "changed_metrics": 0,
+    "unchanged_metrics": 263,
+    "note": "The static view keeps all changed metrics and eight unchanged examples. Full comparison remains available through the live backend."
+  }
+}

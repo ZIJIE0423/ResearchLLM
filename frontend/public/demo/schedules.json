@@ -1,0 +1,83 @@
+{
+  "schedules": [
+    {
+      "schedule_id": "schedule_nvda_weekly_snapshot",
+      "name": "NVDA Weekly Evidence Review · Snapshot",
+      "config": {
+        "tickers": [
+          "NVDA"
+        ],
+        "as_of": "2026-12-03",
+        "snapshot_only": false,
+        "annual_years": 3,
+        "quarter_limit": 8,
+        "history_days": 365,
+        "document_window_days": 1095,
+        "modules": [
+          "macro_analysis",
+          "industry_analysis",
+          "fundamental_analysis",
+          "financial_statement_analysis",
+          "growth_and_profitability_analysis",
+          "cash_flow_analysis",
+          "solvency_analysis",
+          "valuation_analysis",
+          "market_and_risk_analysis",
+          "peer_comparison",
+          "cross_company_factor_analysis",
+          "earnings_call_analysis",
+          "management_guidance",
+          "scenario_analysis",
+          "evidence_review"
+        ],
+        "metrics": [],
+        "custom_instructions": "Workspace live integration run. Keep conclusions evidence-grounded and explicitly preserve unavailable metrics as N/A.",
+        "preset": "quick",
+        "benchmark": "SPY",
+        "peer": null,
+        "report_language": "en",
+        "report_length": "short",
+        "report_formats": [
+          "md",
+          "pdf",
+          "json"
+        ],
+        "data_sources": [
+          "corporate_ir",
+          "datasinking",
+          "sec_edgar",
+          "seeking_alpha",
+          "transcripts",
+          "uploads",
+          "yahoo_finance"
+        ]
+      },
+      "frequency": "weekly",
+      "time": "09:00",
+      "timezone": "Asia/Shanghai",
+      "weekday": 1,
+      "start_date": "2026-12-04",
+      "enabled": true,
+      "last_run": "2026-12-04T09:30:29.995284+00:00",
+      "next_run": "2026-12-08T01:00:00+00:00",
+      "last_run_id": "run_68d0ddf11f4b4b9987f4357b9e87769a",
+      "run_ids": [
+        "run_68d0ddf11f4b4b9987f4357b9e87769a",
+        "history_20261204T060843913221Z_NVDA"
+      ],
+      "history": [
+        {
+          "run_id": "run_68d0ddf11f4b4b9987f4357b9e87769a",
+          "status": "succeeded",
+          "created_at": "2026-12-04T09:29:14.642795+00:00"
+        },
+        {
+          "run_id": "history_20261204T060843913221Z_NVDA",
+          "status": "succeeded",
+          "created_at": "2026-12-04T06:08:43.913221+00:00"
+        }
+      ],
+      "created_at": "2026-12-04T09:29:14.642795+00:00"
+    }
+  ]
+}

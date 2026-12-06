@@ -1,0 +1,17 @@
+{
+  "mode": "real_run_snapshot",
+  "primary_run_id": "run_68d0ddf11f4b4b9987f4357b9e87769a",
+  "run_ids": [
+    "run_68d0ddf11f4b4b9987f4357b9e87769a",
+    "history_20261204T060843913221Z_NVDA",
+    "history_20261204T060843910235Z_MSFT"
+  ],
+  "primary_run_events": 76,
+  "primary_run_evidence": 51,
+  "primary_run_pdf_pages": 9,
+  "source_as_of": "2026-12-03",
+  "real_run_completed_at": "2026-12-04T09:30:29.995284+00:00",
+  "live_api": false,
+  "credentials_included": false,
+  "full_source_documents_included": false
+}

@@ -1,0 +1,113 @@
+{
+  "templates": [
+    {
+      "template_id": "template_nvda_quick",
+      "name": "NVDA Evidence-first Quick Research",
+      "description": "The actual configuration used by the completed public demo run.",
+      "config": {
+        "tickers": [
+          "NVDA"
+        ],
+        "as_of": "2026-12-03",
+        "snapshot_only": false,
+        "annual_years": 3,
+        "quarter_limit": 8,
+        "history_days": 365,
+        "document_window_days": 1095,
+        "modules": [
+          "macro_analysis",
+          "industry_analysis",
+          "fundamental_analysis",
+          "financial_statement_analysis",
+          "growth_and_profitability_analysis",
+          "cash_flow_analysis",
+          "solvency_analysis",
+          "valuation_analysis",
+          "market_and_risk_analysis",
+          "peer_comparison",
+          "cross_company_factor_analysis",
+          "earnings_call_analysis",
+          "management_guidance",
+          "scenario_analysis",
+          "evidence_review"
+        ],
+        "metrics": [],
+        "custom_instructions": "Workspace live integration run. Keep conclusions evidence-grounded and explicitly preserve unavailable metrics as N/A.",
+        "preset": "quick",
+        "benchmark": "SPY",
+        "peer": null,
+        "report_language": "en",
+        "report_length": "short",
+        "report_formats": [
+          "md",
+          "pdf",
+          "json"
+        ],
+        "data_sources": [
+          "corporate_ir",
+          "datasinking",
+          "sec_edgar",
+          "seeking_alpha",
+          "transcripts",
+          "uploads",
+          "yahoo_finance"
+        ]
+      }
+    },
+    {
+      "template_id": "template_peer_deep",
+      "name": "NVDA + MSFT Deep Peer Review",
+      "description": "Configuration-design example only; this template has not been executed in the static demo.",
+      "config": {
+        "tickers": [
+          "NVDA",
+          "MSFT"
+        ],
+        "as_of": "2026-12-03",
+        "snapshot_only": false,
+        "annual_years": 3,
+        "quarter_limit": 8,
+        "history_days": 365,
+        "document_window_days": 1095,
+        "modules": [
+          "macro_analysis",
+          "industry_analysis",
+          "fundamental_analysis",
+          "financial_statement_analysis",
+          "growth_and_profitability_analysis",
+          "cash_flow_analysis",
+          "solvency_analysis",
+          "valuation_analysis",
+          "market_and_risk_analysis",
+          "peer_comparison",
+          "cross_company_factor_analysis",
+          "earnings_call_analysis",
+          "management_guidance",
+          "scenario_analysis",
+          "evidence_review"
+        ],
+        "metrics": [],
+        "custom_instructions": "Workspace live integration run. Keep conclusions evidence-grounded and explicitly preserve unavailable metrics as N/A.",
+        "preset": "deep",
+        "benchmark": "SPY",
+        "peer": null,
+        "report_language": "en",
+        "report_length": "long",
+        "report_formats": [
+          "md",
+          "pdf",
+          "json"
+        ],
+        "data_sources": [
+          "corporate_ir",
+          "datasinking",
+          "sec_edgar",
+          "seeking_alpha",
+          "transcripts",
+          "uploads",
+          "yahoo_finance"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,562 @@
+{
+  "tickers": [
+    "NVDA",
+    "MSFT"
+  ],
+  "companies": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "currency": "USD",
+      "available": true
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "currency": "USD",
+      "available": true
+    }
+  ],
+  "modules": [
+    {
+      "key": "macro_analysis",
+      "name": "Macro Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "industry_analysis",
+      "name": "Industry Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "fundamental_analysis",
+      "name": "Fundamental Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "financial_statement_analysis",
+      "name": "Financial Statement Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "growth_and_profitability_analysis",
+      "name": "Growth And Profitability Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "cash_flow_analysis",
+      "name": "Cash Flow Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "solvency_analysis",
+      "name": "Solvency Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "valuation_analysis",
+      "name": "Valuation Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "market_and_risk_analysis",
+      "name": "Market And Risk Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "peer_comparison",
+      "name": "Peer Comparison",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "cross_company_factor_analysis",
+      "name": "Cross Company Factor Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "earnings_call_analysis",
+      "name": "Earnings Call Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "management_guidance",
+      "name": "Management Guidance",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "scenario_analysis",
+      "name": "Scenario Analysis",
+      "status": "implemented",
+      "source": "V4 research schema"
+    },
+    {
+      "key": "evidence_review",
+      "name": "Evidence Review",
+      "status": "implemented",
+      "source": "V4 research schema"
+    }
+  ],
+  "metrics": [
+    {
+      "key": "annual_volatility",
+      "name": "Annual Volatility",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "approx_trailing_pe",
+      "name": "Approx Trailing Pe",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "approx_ttm_eps",
+      "name": "Approx Ttm Eps",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "capex",
+      "name": "Capex",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "capex_intensity",
+      "name": "Capex Intensity",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "cash_conversion",
+      "name": "Cash Conversion",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "close",
+      "name": "Close",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "current_fy_consensus_multiple",
+      "name": "Current Fy Consensus Multiple",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "current_ratio",
+      "name": "Current Ratio",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "cvar95",
+      "name": "Cvar95",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "debt_equity",
+      "name": "Debt Equity",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "eps",
+      "name": "Eps",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "fcf",
+      "name": "Fcf",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "fcf_margin",
+      "name": "Fcf Margin",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "fcf_yoy",
+      "name": "Fcf Yoy",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "gross_margin",
+      "name": "Gross Margin",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "gross_profit",
+      "name": "Gross Profit",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "inventory_growth_since_fy",
+      "name": "Inventory Growth Since Fy",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "max_drawdown",
+      "name": "Max Drawdown",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "net_income",
+      "name": "Net Income",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "net_margin",
+      "name": "Net Margin",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "next_fy_consensus_multiple",
+      "name": "Next Fy Consensus Multiple",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "ocf",
+      "name": "Ocf",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "operating_income",
+      "name": "Operating Income",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "operating_margin",
+      "name": "Operating Margin",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "pb",
+      "name": "Pb",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "pe",
+      "name": "Pe",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "receivables_growth_since_fy",
+      "name": "Receivables Growth Since Fy",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "revenue",
+      "name": "Revenue",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "revenue_growth",
+      "name": "Revenue Growth",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "roa",
+      "name": "Roa",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "roe",
+      "name": "Roe",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "sharpe",
+      "name": "Sharpe",
+      "status": "unavailable",
+      "reason": "FRED risk-free adapter is not implemented",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "total_return",
+      "name": "Total Return",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "ttm_fcf_yield",
+      "name": "Ttm Fcf Yield",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    },
+    {
+      "key": "var95",
+      "name": "Var95",
+      "status": "conditional",
+      "reason": "Calculated only when compatible dated inputs exist; otherwise N/A",
+      "na_behavior": "Value remains null/N/A with deterministic reason and lineage"
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "corporate_ir",
+      "name": "Corporate Investor Relations",
+      "type": "official primary source",
+      "coverage": "Targeted NVIDIA/Microsoft official announcements; not exhaustive discovery",
+      "enabled": true,
+      "status": "connected",
+      "connected": true,
+      "last_success_at": "2026-12-04T09:29:37.186851+00:00",
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 0,
+      "official_url": null
+    },
+    {
+      "id": "datasinking",
+      "name": "DataSinking",
+      "type": "report discovery",
+      "coverage": "Unverified remote report metadata; requires DATASINK_API_KEY",
+      "enabled": true,
+      "status": "requires_configuration",
+      "connected": null,
+      "last_success_at": null,
+      "error": "DATASINK_API_KEY is not configured",
+      "key_required": true,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 1,
+      "official_url": null
+    },
+    {
+      "id": "fred",
+      "name": "FRED",
+      "type": "macro",
+      "coverage": "Adapter not implemented; risk-free inputs and Sharpe remain N/A",
+      "enabled": false,
+      "status": "unavailable",
+      "connected": null,
+      "last_success_at": null,
+      "error": "FRED adapter not implemented",
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": false,
+      "priority": null,
+      "official_url": null
+    },
+    {
+      "id": "sec_edgar",
+      "name": "SEC EDGAR",
+      "type": "primary filings",
+      "coverage": "Archived SEC XBRL and configured online 10-K/10-Q/8-K collection",
+      "enabled": true,
+      "status": "unverified",
+      "connected": null,
+      "last_success_at": null,
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 2,
+      "official_url": null
+    },
+    {
+      "id": "seeking_alpha",
+      "name": "Seeking Alpha",
+      "type": "news metadata",
+      "coverage": "Public RSS metadata only; article bodies are not collected",
+      "enabled": true,
+      "status": "unverified",
+      "connected": null,
+      "last_success_at": null,
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 3,
+      "official_url": null
+    },
+    {
+      "id": "transcripts",
+      "name": "Earnings Call Transcripts",
+      "type": "earnings call",
+      "coverage": "Archived transcripts and bounded public-page refresh",
+      "enabled": true,
+      "status": "unverified",
+      "connected": null,
+      "last_success_at": null,
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 4,
+      "official_url": null
+    },
+    {
+      "id": "uploads",
+      "name": "User Uploads",
+      "type": "local evidence",
+      "coverage": "Validated JSON/TXT/MD/PDF records stored locally for NVDA/MSFT",
+      "enabled": true,
+      "status": "unverified",
+      "connected": null,
+      "last_success_at": null,
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 5,
+      "official_url": null
+    },
+    {
+      "id": "yahoo_finance",
+      "name": "Yahoo Finance",
+      "type": "market / estimates",
+      "coverage": "Adjusted prices, news metadata and dated analyst estimates",
+      "enabled": true,
+      "status": "connected",
+      "connected": true,
+      "last_success_at": "2026-12-04T09:29:47.539636+00:00",
+      "error": null,
+      "key_required": false,
+      "key_configured": false,
+      "cache_fallback": true,
+      "priority": 6,
+      "official_url": null
+    }
+  ],
+  "data_source_settings": {
+    "enabled": {
+      "yahoo_finance": true,
+      "datasinking": true,
+      "corporate_ir": true,
+      "seeking_alpha": true,
+      "sec_edgar": true,
+      "uploads": true,
+      "transcripts": true
+    },
+    "priority": {
+      "corporate_ir": 0,
+      "datasinking": 1,
+      "sec_edgar": 2,
+      "seeking_alpha": 3,
+      "transcripts": 4,
+      "uploads": 5,
+      "yahoo_finance": 6
+    },
+    "cache_fallback": {
+      "yahoo_finance": true,
+      "datasinking": true,
+      "corporate_ir": true,
+      "seeking_alpha": true,
+      "sec_edgar": true,
+      "uploads": true,
+      "transcripts": true
+    },
+    "custom_urls": []
+  },
+  "execution": {
+    "mode": "single_serial_subprocess",
+    "persistent_events": true,
+    "sse": true,
+    "supported_artifacts": [
+      "audit.json",
+      "claim_repairs.json",
+      "claim_review.json",
+      "crosscheck.json",
+      "depth.json",
+      "editorial_checks.json",
+      "evidence.json",
+      "failure.json",
+      "metrics.json",
+      "pdf_validation.json",
+      "report.json",
+      "report.md",
+      "report.pdf",
+      "research.json",
+      "research_before_review.json",
+      "run_config.json",
+      "tool_trace.json",
+      "validation.json"
+    ]
+  },
+  "limitations": [
+    "Only NVDA and MSFT are supported; values with incompatible inputs remain N/A.",
+    "Archived snapshots and third-party estimates may be stale and are not independently reverified.",
+    "Reports are English; short/standard/long change investigation budget and writing constraints. JSON is always retained as an internal audit artifact.",
+    "Report comparison uses deterministic values and exact claim differences, not semantic equivalence.",
+    "Uploaded filings are local user-provided evidence; the server does not fetch arbitrary URLs.",
+    "Source priority is persisted and injected; current V4 does not implement a separate priority-based failover scheduler.",
+    "FRED, Chinese/bilingual reports and companies beyond NVDA/MSFT are not implemented."
+  ]
+}

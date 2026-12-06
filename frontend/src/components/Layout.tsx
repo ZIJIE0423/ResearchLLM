@@ -1,10 +1,12 @@
 import { createContext, useContext, useState } from 'react';
-import { NavLink, Outlet, useLocation } from 'react-router-dom';
+import { NavLink, Link, Outlet, useLocation } from 'react-router-dom';
 import {
   Activity, BarChart3, Bot, CalendarClock, ChevronRight, Database, FileText,
   Menu, PlusSquare, Settings, ShieldCheck, X,
 } from 'lucide-react';
 import { researchApi } from '../api';
+import { STATIC_DEMO } from '../api/client';
+import { DEMO_RUN_ID } from '../api/demo';
 import { useAsync } from '../api/hooks';
 import type { Capabilities } from '../types';
 import { IconButton } from './ui';
@@ -53,16 +55,17 @@ export default function Layout() {
         </NavLink>)}</nav>
         <div className="sidebar-foot">
           <div className="trust-note"><ShieldCheck size={18} /><div><strong>Evidence-first</strong><span>可追溯研究，非投资建议</span></div></div>
-          <div className="connection-row"><span className={`connection-dot ${error ? 'offline' : ''}`} /><span>{loading ? '正在连接研究服务' : error ? '研究服务未连接' : '研究服务已连接'}</span></div>
+          <div className="connection-row"><span className={`connection-dot ${error && !STATIC_DEMO ? 'offline' : ''}`} /><span>{STATIC_DEMO ? '真实运行快照 · 只读演示' : loading ? '正在连接研究服务' : error ? '研究服务未连接' : '研究服务已连接'}</span></div>
         </div>
       </aside>
       <div className="main-column">
         <header className="topbar">
           <div className="topbar-left"><IconButton label="打开导航" className="mobile-menu" onClick={() => setMobileOpen(true)}><Menu size={20} /></IconButton><span className="topbar-section">Research Workspace</span><ChevronRight size={13} /><strong>{title}</strong></div>
-          <div className="topbar-right"><span className="env-badge">RESEARCH</span><span className="topbar-divider" /><span className="api-label"><span className={`connection-dot ${error ? 'offline' : ''}`} />API {error ? 'Offline' : 'Online'}</span></div>
+          <div className="topbar-right"><span className="env-badge">{STATIC_DEMO ? 'DEMO SNAPSHOT' : 'RESEARCH'}</span><span className="topbar-divider" /><span className="api-label"><span className={`connection-dot ${error && !STATIC_DEMO ? 'offline' : ''}`} />{STATIC_DEMO ? 'Sample Ready' : `API ${error ? 'Offline' : 'Online'}`}</span></div>
         </header>
-        {import.meta.env.VITE_STATIC_PREVIEW === 'true' && <div className="static-preview-notice" role="status">
-          <strong>GitHub Pages 静态预览</strong><span>前端已公开托管；实时研究、数据库与 Copilot 需要另行配置后端 API。</span>
+        {STATIC_DEMO && <div className="static-preview-notice demo-notice" role="status">
+          <div><strong>交互式产品样例 · 真实历史运行快照</strong><span>3 份真实报告可浏览；不会发起新研究或调用模型。披露原文已裁剪，数据截至 2026-12-03。</span></div>
+          <nav aria-label="样例快捷入口"><Link to={`/reports/${DEMO_RUN_ID}`}>完整报告</Link><Link to={`/monitor/${DEMO_RUN_ID}`}>七阶段全流程</Link><Link to={`/copilot/${DEMO_RUN_ID}`}>Copilot 问答</Link><Link to="/research/new">研究配置</Link></nav>
         </div>}
         <main className="page-content"><Outlet /></main>
         <footer className="app-footer">Equity Research Agent · 所有结论需结合原始披露独立核验 <span>数据截至各报告 as-of date</span></footer>

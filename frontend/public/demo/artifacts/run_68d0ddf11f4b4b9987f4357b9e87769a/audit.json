@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "metric_records": 263,
+  "available_metric_records": 261,
+  "formula_errors": [],
+  "legacy_metric_records_recalculated": 9,
+  "annual_crosscheck_matches": 42,
+  "repaired_claims_accepted": 10,
+  "editorial_changes": 1,
+  "semantic_screen": {
+    "supported": 13,
+    "partial": 10,
+    "unsupported": 0,
+    "not_applicable": 3,
+    "unreviewed": 0
+  },
+  "method": "same-model citation screening; partial and unsupported assertions removed; not independent source verification",
+  "stage_seconds": {
+    "research_planning": 0.03,
+    "data_collection": 31.857,
+    "evidence_extraction": 0.015,
+    "financial_calculation": 0.003,
+    "research_analysis": 17.911,
+    "review_and_self_reflection": 24.214
+  },
+  "elapsed_seconds": 74.04
+}

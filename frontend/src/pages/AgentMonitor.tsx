@@ -7,7 +7,7 @@ import {
 } from 'lucide-react';
 import { researchApi } from '../api';
 import { normalizeRunEvent } from '../api/adapters';
-import { apiUrl } from '../api/client';
+import { apiUrl, STATIC_DEMO } from '../api/client';
 import { useAsync } from '../api/hooks';
 import { Button, Card, EmptyState, ErrorState, LoadingState, Notice, PageHeader, StatusBadge, Tabs } from '../components/ui';
 import type { ResearchRun, RunEvent } from '../types';
@@ -78,6 +78,7 @@ export default function AgentMonitor() {
     }
   }, [runId, runsState.data, selectedId, navigate]);
   useEffect(() => {
+    if (STATIC_DEMO) return;
     const timer = window.setInterval(() => { void runsState.reload(); }, 10000);
     return () => window.clearInterval(timer);
   }, [runsState.reload]);
@@ -88,6 +89,7 @@ export default function AgentMonitor() {
   }, [selectedId, detailState.data?.status, detailState.reload]);
 
   useEffect(() => {
+    if (STATIC_DEMO) { setStreamState('closed'); return; }
     if (!selectedId || !detailState.data || !['running', 'queued'].includes(detailState.data.status)) {
       setStreamState('closed');
       return;
@@ -150,7 +152,7 @@ export default function AgentMonitor() {
   };
 
   return <div className="monitor-page">
-    <PageHeader eyebrow="LIVE OPERATIONS" title="Agent Monitor" description="观察真实研究阶段、工具调用和证据流；所有状态与耗时来自研究服务。" actions={<Button variant="secondary" icon={<RefreshCw size={15} />} onClick={() => { void runsState.reload(); void detailState.reload(); }}>刷新状态</Button>} />
+    <PageHeader eyebrow={STATIC_DEMO ? 'PERSISTED RUN REPLAY' : 'LIVE OPERATIONS'} title="Agent Monitor" description={STATIC_DEMO ? '查看真实历史运行的七阶段、工具调用、来源与耗时；事件顺序和数值来自 SQLite 持久化记录。' : '观察真实研究阶段、工具调用和证据流；所有状态与耗时来自研究服务。'} actions={<Button variant="secondary" icon={<RefreshCw size={15} />} onClick={() => { void runsState.reload(); void detailState.reload(); }}>刷新状态</Button>} />
     {actionError && <Notice tone="error">{actionError}</Notice>}
     <div className="monitor-layout">
       <Card className="runs-sidebar">
@@ -163,7 +165,7 @@ export default function AgentMonitor() {
           <Card className="run-overview">
             <div className="run-title-row"><div><div className="eyebrow">RUN {run.id}</div><h2>{run.ticker} <span>{run.company_name}</span></h2><p>As of {run.as_of ?? '—'} · {run.preset ?? 'Research'} · Created {formatDateTime(run.created_at)}</p></div><div className="run-title-actions"><StatusBadge status={run.status} />{['running', 'queued'].includes(run.status) && <Button variant="danger" size="sm" loading={cancelling} icon={<Square size={13} />} onClick={cancel}>取消运行</Button>}{run.status === 'completed' && <Link className="button button-primary button-sm" to={`/reports/${run.id}`}>查看报告 <ArrowRight size={14} /></Link>}</div></div>
             {run.error && <Notice tone="error" title="运行错误">{run.error}</Notice>}
-            <div className="run-kpis"><div><span>当前阶段</span><strong>{run.current_stage ?? '—'}</strong></div><div><span>当前任务</span><strong>{run.current_task ?? '—'}</strong></div><div><span>实际进度</span><strong>{run.progress !== undefined ? `${run.progress <= 1 ? Math.round(run.progress * 100) : Math.round(run.progress)}%` : '未提供'}</strong></div><div><span>事件流</span><strong className={`stream-label ${streamState}`}><span />{streamState === 'live' ? 'SSE Live' : streamState === 'connecting' ? 'SSE Reconnecting' : 'Polling / Closed'}</strong></div></div>
+            <div className="run-kpis"><div><span>当前阶段</span><strong>{run.current_stage ?? '—'}</strong></div><div><span>当前任务</span><strong>{run.current_task ?? '—'}</strong></div><div><span>实际进度</span><strong>{run.progress !== undefined ? `${run.progress <= 1 ? Math.round(run.progress * 100) : Math.round(run.progress)}%` : '未提供'}</strong></div><div><span>事件流</span><strong className={`stream-label ${streamState}`}><span />{STATIC_DEMO ? 'Persisted Snapshot' : streamState === 'live' ? 'SSE Live' : streamState === 'connecting' ? 'SSE Reconnecting' : 'Polling / Closed'}</strong></div></div>
           </Card>
 
           <Card className="pipeline-card"><div className="card-title-row"><div><h2>Research Pipeline</h2><p>七阶段执行视图 · 未返回的状态明确保留为等待中</p></div><Activity size={19} /></div><div className="pipeline">{stages.map((stage, index) => {

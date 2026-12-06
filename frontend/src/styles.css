@@ -675,6 +675,13 @@ select { appearance: auto; }
 .static-preview-notice { display: flex; align-items: center; gap: 12px; padding: 11px 28px; border-bottom: 1px solid #ead7a8; background: #fff8e8; color: #73520d; font-size: 12px; }
 .static-preview-notice strong { flex: 0 0 auto; font-size: 12px; }
 .static-preview-notice span { color: #80672f; }
+.demo-notice { justify-content: space-between; gap: 24px; padding-block: 12px; border-color: #cfe2d8; background: #f1faf5; color: #175b3b; }
+.demo-notice > div { display: flex; align-items: center; gap: 12px; }
+.demo-notice span { color: #49715e; }
+.demo-notice nav { display: flex; flex: 0 0 auto; gap: 6px; }
+.demo-notice nav a { padding: 5px 9px; border: 1px solid #c7ddd2; border-radius: 6px; background: #fff; color: #175b3b; font-weight: 650; text-decoration: none; white-space: nowrap; }
+.demo-notice nav a:hover { border-color: #74a88f; background: #e7f5ed; }
+@media (max-width: 1100px) { .demo-notice { align-items: flex-start; flex-direction: column; gap: 10px; } .demo-notice nav { flex-wrap: wrap; } }
 
 @media (max-width: 760px) {
   .page-content { padding: 22px 15px 35px; }

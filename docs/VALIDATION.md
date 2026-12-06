@@ -74,6 +74,49 @@
 - 静态构建未检出 DeepSeek Key；前端依赖审计仍为 0 vulnerabilities。
 - GitHub Pages 仅托管静态前端。FastAPI、SQLite、worker、真实研究和 Copilot 后端尚未公网部署。
 
+## 交互式产品样例（2026-12-06）
+
+静态 Pages 不再是「接口报错的空壳」，而是加载真实历史运行快照的只读演示。
+
+### 快照来源
+
+- 导出脚本：`frontend/scripts/export_demo.py`（通过 FastAPI TestClient 读取真实 SQLite 与产物目录，不发起模型调用或网络请求）。
+- 公开数据：`frontend/public/demo/`，共 21 个文件、约 830 KB。
+- 包含 3 份真实报告：`run_68d0ddf11f4b4b9987f4357b9e87769a`（NVDA，76 事件 / 51 证据 / 9 页 PDF）、NVDA 历史 run、MSFT 历史 run。
+- 裁剪内容：披露原文截断至 700 字符、`depth.raw` 与图表中间数据移除、本地绝对路径替换、密钥与第三方全文不导出。
+- 导出脚本自带泄露检查：出现本地路径或 `sk-` 形态密钥即抛错中止。
+
+### 演示行为
+
+| 能力 | 静态 Pages | 接入后端 |
+| --- | --- | --- |
+| 浏览 3 份真实报告、指标、图表、证据、N/A 原因 | 支持 | 支持 |
+| 查看七阶段、76 条真实事件、工具调用与耗时 | 支持（持久化快照） | 支持（实时 SSE） |
+| 查看 Copilot 历史问答、工具 receipts、来源引用 | 支持（只读） | 支持（可继续追问） |
+| 报告比较、模板、定时任务配置展示 | 支持（只读） | 支持（可写） |
+| 发起新研究、保存模板、上传文件、改 LLM 设置 | 明确禁用 | 支持 |
+
+- 只读边界由 `frontend/src/api/demo.ts` 强制：任何非 GET 请求直接抛错，不会返回伪造的成功响应。
+- 静态构建使用 `VITE_STATIC_PREVIEW=true` 且未配置 `VITE_API_BASE_URL` 时才启用演示层；配置了后端地址即自动走真实 API。
+
+### 验证
+
+- 本地预览服务器 `frontend/scripts/preview_server.py` 复现 GitHub Pages 的 `/ResearchLLM/` 基路径与 SPA 回退。
+- 无头 Chrome 渲染四个页面：报告页、Agent Monitor、Copilot、New Research。
+  - 报告页：真实标题、Executive Summary 的 FACT/INFERENCE 卡片、来源 ID、9 项关键指标、Pb 与 TTM FCF Yield 的 N/A 原因全部可见。
+  - Agent Monitor：七阶段全部 completed 并显示各自真实耗时（30 ms → 150 ms），事件分类计数为「全部事件 76 / 工具调用 38 / 错误与重试 0」。
+  - Copilot：真实回答、`calculate_growth` 的 arguments/result/unit/formula、S003/S002 来源 ID 与年度 metric keys 全部可见，输入框已禁用。
+  - 根路径自动重定向到报告页，与报告页截图完全一致。
+- 关键指标抽查：`NVDA.quarter.revenue_yoy = 1.0321`（115.844 bn vs 去年同期 57.006 bn）与 `depth.json` 中后端确定性计算一致，前端未重算或篡改。
+- 后端回归：37 项测试，**36 项通过，1 项显式 skip**（Windows 符号链接权限）。
+- 敏感信息扫描：`frontend/public/demo/` 未检出密钥、本地路径或 API Key 字段。
+
+### 边界
+
+- 样例是**历史运行快照**，不是实时研究，也不构成投资建议。
+- 静态站点不会创建任务、调用模型或消耗额度；所有写操作在 UI 与数据层双重禁用。
+- 完整功能仍需独立部署 FastAPI 后端，并配置 `VITE_API_BASE_URL` 与 `WORKSPACE_CORS_ORIGINS`。
+
 ## 尚需人工或外部环境验证
 
 - 未对每一份报告的全部语义、数字与外部原件做独立人工审计。

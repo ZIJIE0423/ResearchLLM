@@ -1,0 +1,244 @@
+{
+  "executive_summary": [
+    {
+      "type": "fact",
+      "text": "Through the quarter ended 2026-10-25 NVDA revenue and GAAP operating margin kept scaling year over year while cash conversion was roughly three-quarters, with receivables and inventory growth outpacing the fiscal-year-end base, making working-capital funding the key question rather than demand.",
+      "source_ids": [
+        "S012",
+        "S003"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Approximate forward normalized multiples derived from the 2026-11-18 vendor consensus snapshot and the 2026-12-03 price sit well below realized earnings growth, which is consistent with the market pricing durability risks such as customer concentration and export controls rather than doubting current earnings; exact TTM P/E is unavailable.",
+      "source_ids": [
+        "S017",
+        "S051",
+        "S012"
+      ]
+    }
+  ],
+  "macro_analysis": [
+    {
+      "type": "missing",
+      "text": "No macro dataset (rates, power/policy, hyperscaler budget guidance) was retrieved; the macro-to-revenue link is asserted only as unverified assumption, so macro drivers are N/A in this run.",
+      "source_ids": [
+        "S038"
+      ]
+    }
+  ],
+  "industry_analysis": [
+    {
+      "type": "fact",
+      "text": "Data Center was ~90% of FY2026 revenue and Q3 FY2027 Data Center revenue rose 110% y/y, so industry demand concentration in AI compute is extreme and tilts the thesis to one end market.",
+      "source_ids": [
+        "S024",
+        "S019"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Filing language about customers with in-house capability substituting their own solutions, plus export controls encouraging design-out, are the sourced competitive mechanisms; quantified rival share data is N/A.",
+      "source_ids": [
+        "S039",
+        "S034"
+      ]
+    }
+  ],
+  "company_analysis": [
+    {
+      "type": "fact",
+      "text": "Direct-customer concentration stayed high but rotated: FY2026 top two direct customers were 22% and 14%, versus Q2 FY2027 top customer at 16% and H1 three at 16/15/13%.",
+      "source_ids": [
+        "S022",
+        "S023"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Faster growth in receivables than in the fiscal-year base, with several 10%+ receivable customers, implies revenue recognition is running ahead of collection and that customer credit quality drives cash timing.",
+      "source_ids": [
+        "S012",
+        "S030"
+      ]
+    }
+  ],
+  "financial_analysis": [
+    {
+      "type": "fact",
+      "text": "Latest quarter GAAP gross and operating margins expanded versus the comparable prior-year quarter, while FCF margin narrowed because cash CAPEX more than doubled y/y; this is cash CAPEX, not total investment.",
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Cash conversion near three-quarters, with receivables and inventory growing materially versus the prior-year comparable quarter, suggests the OCF lag reflects working-capital build rather than margin erosion; an alternative reading is softer end-demand, monitored conditionally.",
+      "source_ids": [
+        "S012"
+      ]
+    }
+  ],
+  "valuation_analysis": [
+    {
+      "type": "fact",
+      "text": "Approximate trailing earnings multiple is 16.17x, using reported annual EPS plus comparable YTD EPS difference; not an exact trailing EPS calculation.",
+      "source_ids": [
+        "S017",
+        "S003",
+        "S012"
+      ]
+    },
+    {
+      "type": "missing",
+      "text": "P/B unavailable because actual shares outstanding at the latest financial statement date were not established.",
+      "source_ids": []
+    },
+    {
+      "type": "inference",
+      "text": "The dated analyst-consensus multiples are conditional on forecast earnings and should not be interpreted as current consensus or fair value.",
+      "source_ids": [
+        "S017",
+        "S051"
+      ]
+    }
+  ],
+  "historical_market_risk": [
+    {
+      "type": "fact",
+      "text": "On matched dates 2025-12-03 to 2026-12-03, total return was -15.82% versus SPY +9.25%; difference -25.07 pp.",
+      "source_ids": [
+        "S017",
+        "S018"
+      ]
+    },
+    {
+      "type": "fact",
+      "text": "Realized beta 2.42 and correlation 0.69 describe historical co-movement, not forecast risk or causal attribution.",
+      "source_ids": [
+        "S017",
+        "S018"
+      ]
+    },
+    {
+      "type": "missing",
+      "text": "Risk-free series was unavailable; Sharpe is not reported.",
+      "source_ids": []
+    }
+  ],
+  "recent_events": [
+    {
+      "type": "fact",
+      "text": "Q3 FY2027 (quarter ended 2026-10-25) reported revenue up 20% q/q and 103% y/y with Vera Rubin ramping, and guided Q4 to $130B ±3% excluding any China Data Center compute revenue.",
+      "source_ids": [
+        "S019"
+      ]
+    },
+    {
+      "type": "fact",
+      "text": "On 2026-11-23 the Board reinstated Jensen Huang as CEO after Colette Kress served as interim CEO, disclosed a foreign-intelligence-target investigation and formed a National Security and Export Control Committee.",
+      "source_ids": [
+        "S020",
+        "S046"
+      ]
+    }
+  ],
+  "management_guidance": [
+    {
+      "type": "fact",
+      "text": "Q4 FY2027 guide contemplates GAAP and non-GAAP gross margins of 71-72%, a step-down from Q3 FY2027 GAAP gross margin of 74.8%; GAAP operating expenses are expected to be approximately $11.0 billion.",
+      "source_ids": [
+        "S019"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Management's explicit exclusion of China Data Center compute from guidance is a deliberate conservatism signal; guidance for FY2028 is not disclosed, so the growth durability runway is N/A.",
+      "source_ids": [
+        "S019"
+      ]
+    }
+  ],
+  "future_outlook": [
+    {
+      "type": "inference",
+      "text": "Watch the separately observable conversion links: revenue, receivables, and cash from operations, rather than the narrative alone.",
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Monitoring indicators: days sales outstanding trend, inventory-to-revenue, net inventory provisions, realized gross margin versus the 71-72% guide, and direct-customer share; falsifiers are margin below guide or DSO continuing to rise alongside decelerating q/q revenue.",
+      "source_ids": [
+        "S012",
+        "S026",
+        "S019"
+      ]
+    }
+  ],
+  "bull_case": [
+    {
+      "type": "inference",
+      "text": "Receivables declined versus the prior fiscal-year-end balance while quarterly revenue grew YoY. This is supportive of collection monitoring, but does not establish sales quality or rule out accounting concerns.",
+      "source_ids": [
+        "S012"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Second leg: purchase and supply commitments of ~$95.2B (FY2026) are converted into margin-accretive shipments, which would falsify the view that prepaid capacity exceeds real demand.",
+      "source_ids": [
+        "S025"
+      ]
+    }
+  ],
+  "bear_case": [
+    {
+      "type": "inference",
+      "text": "Falsifiable bear: inventory and receivables have built since fiscal year-end, and gross margin could undershoot guidance, reviving the inventory and excess purchase obligation provision mechanism that previously weighed on gross margin (notably the H20 charge).",
+      "source_ids": [
+        "S012",
+        "S026",
+        "S036"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Ongoing independent-director investigations, national-security/export-control oversight, and China antitrust preliminary findings create compliance obligations and potential China-related restrictions that could affect operations.",
+      "source_ids": [
+        "S020",
+        "S035"
+      ]
+    }
+  ],
+  "key_risks": [
+    {
+      "type": "fact",
+      "text": "Export controls are disclosed to have disproportionately hit NVIDIA, spawned a multi-billion H20 charge, and regulators in China preliminarily found discrimination against Chinese customers.",
+      "source_ids": [
+        "S022",
+        "S035",
+        "S034"
+      ]
+    },
+    {
+      "type": "inference",
+      "text": "Customer concentration plus extended purchase commitments of ~$95.2B mean a single large customer's order change can hit both revenue and inventory write-downs simultaneously.",
+      "source_ids": [
+        "S025",
+        "S023"
+      ]
+    }
+  ],
+  "missing_data": [
+    {
+      "type": "missing",
+      "text": "N/A in this run: macro series, exact TTM P/E and share count for a precise market cap, second-by-second price to 2026-12-03 is only latest observation, rival market-share data, detailed commitment balance as of 2026-10-25, and Sharpe.",
+      "source_ids": [
+        "S017",
+        "S037"
+      ]
+    }
+  ]
+}
